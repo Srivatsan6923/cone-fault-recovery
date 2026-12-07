@@ -1,0 +1,14 @@
+{
+  "name": "rented-llama8b",
+  "base_url": "http://127.0.0.1:18081/v1",
+  "model": "llama-3.1-8b-instruct-q4_k_m",
+  "runtime": "llama.cpp b11669, built from source with CUDA",
+  "weights": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF@bf5b95e96dac0462e2a09145ec66cae9a3f12067 Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf, sha256 7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+  "server": "llama-server -m <file> -ngl 99 -c 49152 --parallel 6 --port 18081",
+  "hardware": "NVIDIA A40, 595.112.07",
+  "params": {
+    "temperature": 0.7,
+    "max_tokens": 512
+  },
+  "served": "Meta-Llama-3.1-8B-Instruct-Q4_K_M"
+}

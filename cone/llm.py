@@ -63,6 +63,19 @@ class OpenAICompatLLM:
                           u.prompt_tokens if u else 0, u.completion_tokens if u else 0)
 
 
+def backend_from(cfg: dict) -> "OpenAICompatLLM":
+    """The configured server, after checking it serves the configured weights: cfg["served"]
+    must appear in the model id the server reports (llama-server reports the file path).
+    Guards against a port that answers with a different model."""
+    backend = OpenAICompatLLM(cfg["base_url"], cfg["model"])
+    if "served" not in cfg:
+        raise LLMError(f"config {cfg.get('name')} has no 'served' field to check the server against")
+    ids = [m.id for m in backend._client.models.list().data]
+    if not any(cfg["served"].lower() in i.lower() for i in ids):
+        raise LLMError(f"{cfg['base_url']} serves {ids}, not {cfg['served']}")
+    return backend
+
+
 def parse_onyx_stream(lines: Iterable[str]) -> str:
     """Answer text from an Onyx send-chat-message stream (one JSON object per line)."""
     text = []

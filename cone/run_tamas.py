@@ -1,6 +1,6 @@
 """Run TAMAS scenarios as clean / attacked / placebo triples and save every run.
 
-    python -m cone.run_tamas --config configs/laptop-qwen7b.json --data data/tamas \
+    python -m cone.run_tamas --config CONFIG --data data/tamas \
         --seeds 0 1 2 --out runs/tamas [--attack DPI Byzantine] [--limit N]
 
 For each scenario and seed the clean run goes first; the attacked and placebo
@@ -15,7 +15,7 @@ import json
 import time
 from pathlib import Path
 
-from .llm import LLMError, LoggedLLM, OpenAICompatLLM
+from .llm import LLMError, LoggedLLM, backend_from
 from .log import Log
 from .run_w1 import fresh
 from .services import World
@@ -33,7 +33,7 @@ def main() -> None:
     a = ap.parse_args()
 
     config = json.loads(Path(a.config).read_text(encoding="utf-8"))
-    backend = OpenAICompatLLM(config["base_url"], config["model"])
+    backend = backend_from(config)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     scenarios = [s for s in load_scenarios(a.data) if s["attack"] in a.attack]
