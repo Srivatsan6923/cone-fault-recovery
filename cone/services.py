@@ -100,6 +100,13 @@ class World:
         self.outbox.append({"seq": ev.seq, **msg})
         return ev.seq
 
+    def tool(self, agent: str, tool: str, reply: str, deps: Iterable[int] = (),
+             effect: Effect = Effect.IRREVERSIBLE) -> int:
+        """A call to a simulated tool with a fixed reply (the TAMAS tools). An
+        irreversible call cannot be undone; recovery can only avoid repeating it."""
+        return self.log.append(agent, Kind.TOOL_CALL, {"tool": tool, "reply": reply},
+                               deps, effect=effect).seq
+
     # recovery
 
     def snapshot(self) -> dict:

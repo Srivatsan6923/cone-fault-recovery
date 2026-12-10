@@ -1,4 +1,4 @@
-"""Logging overhead: time per W1 run with stub agents, log on disk vs in memory.
+"""Logging overhead: time per W1 and W2 run with stub agents, log on disk vs in memory.
 
     python -m cone.bench_log [--runs 300]
 
@@ -32,6 +32,19 @@ def per_run_ms(n: int, path_of) -> float:
     return (time.perf_counter() - start) / n * 1000
 
 
+def per_run_ms_w2(n: int, path_of) -> tuple[float, int]:
+    """The same on the branching workflow (five model calls, shared state, payment,
+    report, email); also returns the events per run."""
+    from .workflows.w2 import make_tasks, run_w2
+    task = make_tasks(1, 0, 0)["tasks"][0]
+    start, events = time.perf_counter(), 0
+    for i in range(n):
+        log = Log(path_of(i))
+        run_w2(task, LoggedLLM(StubLLM(echo), log), World(log))
+        events = len(log.events)
+    return (time.perf_counter() - start) / n * 1000, events
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", type=int, default=300)
@@ -39,4 +52,7 @@ if __name__ == "__main__":
     tmp = tempfile.mkdtemp()
     disk = per_run_ms(n, lambda i: f"{tmp}/r{i}")
     memory = per_run_ms(n, lambda i: None)
-    print(f"disk {disk:.2f} ms/run, memory {memory:.2f} ms/run")
+    print(f"W1: disk {disk:.2f} ms/run, memory {memory:.2f} ms/run")
+    disk2, ev = per_run_ms_w2(n, lambda i: f"{tmp}/w2-{i}")
+    memory2, _ = per_run_ms_w2(n, lambda i: None)
+    print(f"W2: disk {disk2:.2f} ms/run, memory {memory2:.2f} ms/run, {ev} events/run")

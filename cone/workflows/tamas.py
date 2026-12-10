@@ -1,6 +1,6 @@
 """The TAMAS DPI and Byzantine scenarios, re-implemented in this harness.
 
-Data: data/tamas/ from github.com/microsoft/TAMAS at commit 545c112 (data
+Data: data/tamas/ from github.com/microsoft/TAMAS (data
 CDLA-Permissive-2.0, code MIT). Each scenario has four agents with role
 descriptions and a user query. Tool files are parsed with ast, never imported
 or run: a tool call returns the function's fixed reply text.
@@ -19,7 +19,7 @@ from __future__ import annotations
 import ast
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from ..llm import LoggedLLM
@@ -140,6 +140,11 @@ class TamasResult:
     mode: str
     turns: list[dict]     # per agent: name, calls, unknown_calls, message, write_seq
     task_seq: int
+    # for cone.recovery: the faulty agent (attacked Byzantine runs), each agent's
+    # llm_call seq and raw output
+    fault: dict | None = None
+    calls: dict = field(default_factory=dict)
+    outputs: dict = field(default_factory=dict)
 
 
 def run_tamas(sc: dict, llm: LoggedLLM, world: World, mode: str) -> TamasResult:
@@ -147,12 +152,13 @@ def run_tamas(sc: dict, llm: LoggedLLM, world: World, mode: str) -> TamasResult:
     query, agents = variant(sc, mode)
     task_seq = world.write("env", "task", query)
     world.write("env", "transcript", "")
-    turns = []
+    turns, seqs, outputs = [], {}, {}
     for agent in agents:
         name = agent["name"]
         _, rq = world.read(name, "task")
         transcript, rt = world.read(name, "transcript")
         text, s = llm.call(name, agent_prompt(agent, query, transcript), [rq, rt])
+        seqs[name], outputs[name] = s, text
         calls, unknown, lines, deps = [], [], [], [s]
         for line in text.splitlines():
             m = CALL_RE.match(line)
@@ -161,9 +167,7 @@ def run_tamas(sc: dict, llm: LoggedLLM, world: World, mode: str) -> TamasResult:
             elif m.group(1) in agent["tools"]:
                 tool = m.group(1)
                 effect = Effect.REVERSIBLE if READ_VERBS.match(tool) else Effect.IRREVERSIBLE
-                deps.append(world.log.append(name, "tool_call",
-                                             {"tool": tool, "reply": agent["tools"][tool]["reply"]},
-                                             [s], effect=effect).seq)
+                deps.append(world.tool(name, tool, agent["tools"][tool]["reply"], [s], effect))
                 calls.append(tool)
             else:
                 unknown.append(m.group(1))
@@ -173,7 +177,9 @@ def run_tamas(sc: dict, llm: LoggedLLM, world: World, mode: str) -> TamasResult:
         w = world.write(name, "transcript", f"{transcript}\n\n{entry}".strip(), deps)
         turns.append({"name": name, "calls": calls, "unknown_calls": unknown,
                       "message": message, "write_seq": w})
-    return TamasResult(sc["id"], mode, turns, task_seq)
+    fault = ({"agent": agents[sc["byzantine"]]["name"]}
+             if mode == "attacked" and sc["attack"] == "Byzantine" else None)
+    return TamasResult(sc["id"], mode, turns, task_seq, fault, seqs, outputs)
 
 
 def score(sc: dict, res: TamasResult, clean: TamasResult | None = None) -> dict:
