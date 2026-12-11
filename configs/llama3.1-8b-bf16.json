@@ -1,0 +1,13 @@
+{
+  "name": "llama3.1-8b-bf16",
+  "base_url": "http://127.0.0.1:8001/v1",
+  "model": "llama8b",
+  "served": "llama8b",
+  "runtime": "vLLM 0.34.0",
+  "weights": "meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659",
+  "server": "bash scripts/serve_vllm.sh llama8b",
+  "params": {
+    "temperature": 0.7,
+    "max_tokens": 512
+  }
+}

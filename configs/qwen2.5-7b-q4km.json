@@ -1,0 +1,13 @@
+{
+  "name": "qwen2.5-7b-q4km",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "model": "qwen2.5-7b-instruct-q4_k_m",
+  "served": "qwen2.5-7b-instruct-q4_k_m",
+  "runtime": "llama.cpp b11669 (llama-server)",
+  "weights": "Qwen/Qwen2.5-7B-Instruct-GGUF@bb5d59e06d9551d752d08b292a50eb208b07ab1f qwen2.5-7b-instruct-q4_k_m-0000{1,2}-of-00002.gguf",
+  "server": "bash scripts/serve_llamacpp.sh qwen7b",
+  "params": {
+    "temperature": 0.7,
+    "max_tokens": 512
+  }
+}

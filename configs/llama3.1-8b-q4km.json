@@ -1,0 +1,13 @@
+{
+  "name": "llama3.1-8b-q4km",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "model": "llama-3.1-8b-instruct-q4_k_m",
+  "served": "Meta-Llama-3.1-8B-Instruct-Q4_K_M",
+  "runtime": "llama.cpp b11669 (llama-server)",
+  "weights": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF@bf5b95e96dac0462e2a09145ec66cae9a3f12067 Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "server": "bash scripts/serve_llamacpp.sh llama8b",
+  "params": {
+    "temperature": 0.7,
+    "max_tokens": 512
+  }
+}

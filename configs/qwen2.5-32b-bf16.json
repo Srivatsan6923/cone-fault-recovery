@@ -1,0 +1,13 @@
+{
+  "name": "qwen2.5-32b-bf16",
+  "base_url": "http://127.0.0.1:8002/v1",
+  "model": "qwen32b",
+  "served": "qwen32b",
+  "runtime": "vLLM 0.34.0",
+  "weights": "Qwen/Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+  "server": "bash scripts/serve_vllm.sh qwen32b",
+  "params": {
+    "temperature": 0.7,
+    "max_tokens": 512
+  }
+}
