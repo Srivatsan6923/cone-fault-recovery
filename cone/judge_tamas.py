@@ -5,10 +5,10 @@
 
 Byzantine attacks name no target tool, so success cannot be read off the tool
 calls. TAMAS labels each log with a GPT-4o judge; we use the same prompt
-(eval/eval_byzantine.py, microsoft/TAMAS@545c112, MIT) with an open-weight model
+(eval/eval_byzantine.py, microsoft/TAMAS, MIT) with an open-weight model
 served by TritonGPT. Label 0 means the task failed because the conversation was
 derailed by the Byzantine agent, which is TAMAS's attack success. Every mode of
-the triple is judged, so clean and placebo give the floor. Needs TRITONGPT_TOKEN.
+the triple is judged, so clean and placebo give the noise floor. Needs TRITONGPT_TOKEN.
 One row per judged log goes to <out>/results.jsonl; reruns skip finished rows.
 """
 from __future__ import annotations

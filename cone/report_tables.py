@@ -1,6 +1,6 @@
-"""Regenerate the tables and numbers from the saved runs.
+"""W1 and TAMAS tables and numbers from the saved runs.
 
-    python -m cone.report_tables --out results
+    python -m cone.report_tables --out results/generated
 
 Writes w1_propagation.tex, w1_recovery.tex, w1_compact.tex, tamas.tex, cost.dat
 and numbers.tex (macros). Missing values print as "--". Each table fragment
@@ -126,7 +126,7 @@ def main() -> None:
         return {k: w1.mean(v) for k, v in by.items()}
     base_s, ver_s = model_seconds(rows), model_seconds(w1.load(runs / "eval-verify"))
 
-    # cost per injection stage, averaged over the four fault types (Figure 2)
+    # cost per injection stage, averaged over the four fault types
     lines = ["stage restart_tok rollback_tok verify_extra_tok restart_s rollback_s verify_extra_s"]
     cost = {}
     for agent in AGENTS:

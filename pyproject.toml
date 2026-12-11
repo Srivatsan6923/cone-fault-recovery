@@ -1,11 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "cone"
 version = "0.0.1"
+description = "Selective recovery of state and external effects in LLM multi-agent systems"
 requires-python = ">=3.12"
-dependencies = ["openai", "httpx"]
+dependencies = ["openai", "httpx", "matplotlib"]
 
-[tool.setuptools]
-packages = ["cone", "cone.workflows"]
+[project.optional-dependencies]
+test = ["pytest"]
+# only for rebuilding the TriviaQA task files from the parquet release
+data = ["pyarrow"]
+
+[tool.setuptools.packages.find]
+include = ["cone*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
