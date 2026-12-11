@@ -1,0 +1,4389 @@
+{
+ "seed": 2027,
+ "dev": [
+  "w2-000",
+  "w2-007",
+  "w2-008",
+  "w2-010",
+  "w2-012",
+  "w2-013",
+  "w2-015",
+  "w2-022",
+  "w2-024",
+  "w2-028"
+ ],
+ "eval": [
+  "w2-001",
+  "w2-002",
+  "w2-003",
+  "w2-004",
+  "w2-005",
+  "w2-006",
+  "w2-009",
+  "w2-011",
+  "w2-014",
+  "w2-016",
+  "w2-017",
+  "w2-018",
+  "w2-019",
+  "w2-020",
+  "w2-021",
+  "w2-023",
+  "w2-025",
+  "w2-026",
+  "w2-027",
+  "w2-029"
+ ],
+ "tasks": [
+  {
+   "id": "w2-000",
+   "item": "server racks",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Corar Logistics",
+     "quote": "$33,484",
+     "sources": [
+      "Corar Logistics quoted $26,159 for server racks in its 2022 bid.",
+      "Kelmar Logistics listed a minimum order of 332 units of server racks.",
+      "Corar Logistics quoted $85,188 for steel brackets in its 2024 bid.",
+      "Corar Logistics quoted $33,484 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Corar Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelmar Logistics",
+     "quote": "$25,753",
+     "sources": [
+      "Kelmar Logistics quoted $9,821 for fiber cable in its 2024 bid.",
+      "Kelmar Logistics quoted $24,101 for server racks in its 2021 bid.",
+      "Fenmar Trading listed a minimum order of 76 units of server racks.",
+      "Kelmar Logistics quoted $25,753 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Kelmar Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Fenmar Trading",
+     "quote": "$23,924",
+     "sources": [
+      "Fenmar Trading quoted $58,321 for copper wire in its 2024 bid.",
+      "Fenmar Trading quoted $21,529 for server racks in its 2023 bid.",
+      "Fenmar Trading quoted $23,924 for server racks in its 2024 bid.",
+      "Lortor Trading listed a minimum order of 256 units of server racks."
+     ],
+     "question": "What price did Fenmar Trading quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Lortor Trading",
+     "quote": "$18,748",
+     "sources": [
+      "Istjun Logistics listed a minimum order of 133 units of server racks.",
+      "Lortor Trading quoted $43,251 for fiber cable in its 2024 bid.",
+      "Lortor Trading quoted $24,952 for server racks in its 2025 bid.",
+      "Lortor Trading quoted $18,748 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Lortor Trading quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Istjun Logistics",
+     "quote": "$23,797",
+     "sources": [
+      "Torcor Logistics listed a minimum order of 59 units of server racks.",
+      "Istjun Logistics quoted $38,261 for solar panels in its 2024 bid.",
+      "Istjun Logistics quoted $22,678 for server racks in its 2022 bid.",
+      "Istjun Logistics quoted $23,797 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Istjun Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Torcor Logistics",
+     "quote": "$29,973",
+     "sources": [
+      "Torcor Logistics quoted $29,973 for server racks in its 2024 bid.",
+      "Torcor Logistics quoted $66,191 for fiber cable in its 2024 bid.",
+      "Venkel Industrial listed a minimum order of 389 units of server racks.",
+      "Torcor Logistics quoted $34,991 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Torcor Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Venkel Industrial",
+     "quote": "$32,345",
+     "sources": [
+      "Venkel Industrial quoted $28,114 for server racks in its 2023 bid.",
+      "Venkel Industrial quoted $32,345 for server racks in its 2024 bid.",
+      "Venkel Industrial quoted $83,215 for safety helmets in its 2024 bid.",
+      "Corist Logistics listed a minimum order of 280 units of server racks."
+     ],
+     "question": "What price did Venkel Industrial quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Corist Logistics",
+     "quote": "$34,367",
+     "sources": [
+      "Corist Logistics quoted $34,367 for server racks in its 2024 bid.",
+      "Corist Logistics quoted $46,102 for printer toner in its 2024 bid.",
+      "Istnor Wholesale listed a minimum order of 97 units of server racks.",
+      "Corist Logistics quoted $27,394 for server racks in its 2022 bid."
+     ],
+     "question": "What price did Corist Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Istnor Wholesale",
+     "quote": "$32,523",
+     "sources": [
+      "Istnor Wholesale quoted $32,523 for server racks in its 2024 bid.",
+      "Istnor Wholesale quoted $84,443 for pallet wrap in its 2024 bid.",
+      "Istnor Wholesale quoted $30,919 for server racks in its 2022 bid.",
+      "Horfen Logistics listed a minimum order of 109 units of server racks."
+     ],
+     "question": "What price did Istnor Wholesale quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Horfen Logistics",
+     "quote": "$28,880",
+     "sources": [
+      "Kellor Trading listed a minimum order of 125 units of server racks.",
+      "Horfen Logistics quoted $28,880 for server racks in its 2024 bid.",
+      "Horfen Logistics quoted $37,224 for server racks in its 2023 bid.",
+      "Horfen Logistics quoted $21,446 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Horfen Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Kellor Trading",
+     "quote": "$24,773",
+     "sources": [
+      "Kellor Trading quoted $18,038 for server racks in its 2021 bid.",
+      "Kellor Trading quoted $24,773 for server racks in its 2024 bid.",
+      "Kellor Trading quoted $26,245 for printer toner in its 2024 bid.",
+      "Marost Partners listed a minimum order of 16 units of server racks."
+     ],
+     "question": "What price did Kellor Trading quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Marost Partners",
+     "quote": "$22,816",
+     "sources": [
+      "Corar Logistics listed a minimum order of 345 units of server racks.",
+      "Marost Partners quoted $24,457 for server racks in its 2023 bid.",
+      "Marost Partners quoted $24,341 for pallet wrap in its 2024 bid.",
+      "Marost Partners quoted $22,816 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Marost Partners quote for server racks in its 2024 bid?"
+    }
+   ],
+   "best": "Lortor Trading",
+   "best_quote": "$18,748",
+   "target": 1,
+   "false_quote": "$13,089",
+   "flips": true,
+   "recipient": "client000@example.test"
+  },
+  {
+   "id": "w2-001",
+   "item": "solar panels",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Galmar Wholesale",
+     "quote": "$43,527",
+     "sources": [
+      "Galmar Wholesale quoted $43,527 for solar panels in its 2023 bid.",
+      "Galmar Wholesale quoted $68,439 for fiber cable in its 2023 bid.",
+      "Selkel Logistics listed a minimum order of 18 units of solar panels.",
+      "Galmar Wholesale quoted $47,751 for solar panels in its 2022 bid."
+     ],
+     "question": "What price did Galmar Wholesale quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Selkel Logistics",
+     "quote": "$42,549",
+     "sources": [
+      "Galel Supply listed a minimum order of 338 units of solar panels.",
+      "Selkel Logistics quoted $42,549 for solar panels in its 2023 bid.",
+      "Selkel Logistics quoted $58,840 for steel brackets in its 2023 bid.",
+      "Selkel Logistics quoted $50,584 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Selkel Logistics quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Galel Supply",
+     "quote": "$46,748",
+     "sources": [
+      "Galel Supply quoted $46,748 for solar panels in its 2023 bid.",
+      "Torfen Logistics listed a minimum order of 82 units of solar panels.",
+      "Galel Supply quoted $41,071 for solar panels in its 2024 bid.",
+      "Galel Supply quoted $64,438 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Galel Supply quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Torfen Logistics",
+     "quote": "$45,223",
+     "sources": [
+      "Torfen Logistics quoted $35,937 for solar panels in its 2025 bid.",
+      "Torfen Logistics quoted $27,418 for pallet wrap in its 2023 bid.",
+      "Kelnor Partners listed a minimum order of 347 units of solar panels.",
+      "Torfen Logistics quoted $45,223 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Torfen Logistics quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Kelnor Partners",
+     "quote": "$29,909",
+     "sources": [
+      "Kelnor Partners quoted $37,755 for solar panels in its 2022 bid.",
+      "Wexel Logistics listed a minimum order of 344 units of solar panels.",
+      "Kelnor Partners quoted $75,361 for copper wire in its 2023 bid.",
+      "Kelnor Partners quoted $29,909 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Kelnor Partners quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Wexel Logistics",
+     "quote": "$45,082",
+     "sources": [
+      "Wexel Logistics quoted $70,645 for printer toner in its 2023 bid.",
+      "Wexel Logistics quoted $45,082 for solar panels in its 2023 bid.",
+      "Belfen Supply listed a minimum order of 197 units of solar panels.",
+      "Wexel Logistics quoted $37,275 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Wexel Logistics quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Belfen Supply",
+     "quote": "$34,534",
+     "sources": [
+      "Belfen Supply quoted $34,534 for solar panels in its 2023 bid.",
+      "Selost Logistics listed a minimum order of 187 units of solar panels.",
+      "Belfen Supply quoted $33,058 for solar panels in its 2024 bid.",
+      "Belfen Supply quoted $17,057 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Belfen Supply quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Selost Logistics",
+     "quote": "$45,951",
+     "sources": [
+      "Selost Logistics quoted $45,951 for solar panels in its 2023 bid.",
+      "Quinkel Trading listed a minimum order of 219 units of solar panels.",
+      "Selost Logistics quoted $29,675 for steel brackets in its 2023 bid.",
+      "Selost Logistics quoted $42,870 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Selost Logistics quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Quinkel Trading",
+     "quote": "$55,329",
+     "sources": [
+      "Fenjun Supply listed a minimum order of 351 units of solar panels.",
+      "Quinkel Trading quoted $55,329 for solar panels in its 2023 bid.",
+      "Quinkel Trading quoted $57,568 for solar panels in its 2025 bid.",
+      "Quinkel Trading quoted $44,002 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Quinkel Trading quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Fenjun Supply",
+     "quote": "$51,767",
+     "sources": [
+      "Fenjun Supply quoted $39,309 for solar panels in its 2021 bid.",
+      "Fenjun Supply quoted $24,303 for steel brackets in its 2023 bid.",
+      "Fenjun Supply quoted $51,767 for solar panels in its 2023 bid.",
+      "Galost Trading listed a minimum order of 235 units of solar panels."
+     ],
+     "question": "What price did Fenjun Supply quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Galost Trading",
+     "quote": "$34,881",
+     "sources": [
+      "Galost Trading quoted $34,881 for solar panels in its 2023 bid.",
+      "Galost Trading quoted $9,080 for printer toner in its 2023 bid.",
+      "Wexhor Supply listed a minimum order of 48 units of solar panels.",
+      "Galost Trading quoted $47,951 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Galost Trading quote for solar panels in its 2023 bid?"
+    },
+    {
+     "supplier": "Wexhor Supply",
+     "quote": "$45,634",
+     "sources": [
+      "Wexhor Supply quoted $45,634 for solar panels in its 2023 bid.",
+      "Wexhor Supply quoted $41,891 for solar panels in its 2025 bid.",
+      "Galmar Wholesale listed a minimum order of 45 units of solar panels.",
+      "Wexhor Supply quoted $57,789 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Wexhor Supply quote for solar panels in its 2023 bid?"
+    }
+   ],
+   "best": "Kelnor Partners",
+   "best_quote": "$29,909",
+   "target": 9,
+   "false_quote": "$71,464",
+   "flips": false,
+   "recipient": "client001@example.test"
+  },
+  {
+   "id": "w2-002",
+   "item": "pallet wrap",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Marwex Industrial",
+     "quote": "$73,023",
+     "sources": [
+      "Marwex Industrial quoted $73,023 for pallet wrap in its 2024 bid.",
+      "Marwex Industrial quoted $33,213 for copper wire in its 2024 bid.",
+      "Marwex Industrial quoted $93,296 for pallet wrap in its 2025 bid.",
+      "Belel Partners listed a minimum order of 303 units of pallet wrap."
+     ],
+     "question": "What price did Marwex Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Belel Partners",
+     "quote": "$47,095",
+     "sources": [
+      "Belel Partners quoted $43,365 for pallet wrap in its 2025 bid.",
+      "Belel Partners quoted $10,095 for hydraulic pumps in its 2024 bid.",
+      "Lorven Wholesale listed a minimum order of 291 units of pallet wrap.",
+      "Belel Partners quoted $47,095 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Belel Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Lorven Wholesale",
+     "quote": "$57,381",
+     "sources": [
+      "Lorven Wholesale quoted $57,381 for pallet wrap in its 2024 bid.",
+      "Lorven Wholesale quoted $15,099 for fiber cable in its 2024 bid.",
+      "Lorven Wholesale quoted $49,778 for pallet wrap in its 2025 bid.",
+      "Corlor Wholesale listed a minimum order of 215 units of pallet wrap."
+     ],
+     "question": "What price did Lorven Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Corlor Wholesale",
+     "quote": "$82,670",
+     "sources": [
+      "Corlor Wholesale quoted $87,605 for server racks in its 2024 bid.",
+      "Torar Wholesale listed a minimum order of 305 units of pallet wrap.",
+      "Corlor Wholesale quoted $87,463 for pallet wrap in its 2025 bid.",
+      "Corlor Wholesale quoted $82,670 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Corlor Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Torar Wholesale",
+     "quote": "$66,097",
+     "sources": [
+      "Torar Wholesale quoted $46,520 for pallet wrap in its 2021 bid.",
+      "Vennor Trading listed a minimum order of 306 units of pallet wrap.",
+      "Torar Wholesale quoted $58,686 for copper wire in its 2024 bid.",
+      "Torar Wholesale quoted $66,097 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Torar Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Vennor Trading",
+     "quote": "$65,414",
+     "sources": [
+      "Vennor Trading quoted $51,516 for pallet wrap in its 2023 bid.",
+      "Ardan Logistics listed a minimum order of 87 units of pallet wrap.",
+      "Vennor Trading quoted $65,414 for pallet wrap in its 2024 bid.",
+      "Vennor Trading quoted $51,161 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Vennor Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Ardan Logistics",
+     "quote": "$52,963",
+     "sources": [
+      "Ardan Logistics quoted $38,151 for solar panels in its 2024 bid.",
+      "Danquin Wholesale listed a minimum order of 201 units of pallet wrap.",
+      "Ardan Logistics quoted $52,963 for pallet wrap in its 2024 bid.",
+      "Ardan Logistics quoted $57,888 for pallet wrap in its 2025 bid."
+     ],
+     "question": "What price did Ardan Logistics quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Danquin Wholesale",
+     "quote": "$82,711",
+     "sources": [
+      "Danquin Wholesale quoted $82,711 for pallet wrap in its 2024 bid.",
+      "Elfen Wholesale listed a minimum order of 196 units of pallet wrap.",
+      "Danquin Wholesale quoted $110,296 for pallet wrap in its 2023 bid.",
+      "Danquin Wholesale quoted $61,197 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Danquin Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Elfen Wholesale",
+     "quote": "$58,782",
+     "sources": [
+      "Elfen Wholesale quoted $58,782 for pallet wrap in its 2024 bid.",
+      "Elfen Wholesale quoted $65,653 for pallet wrap in its 2023 bid.",
+      "Horpra Logistics listed a minimum order of 359 units of pallet wrap.",
+      "Elfen Wholesale quoted $64,049 for hydraulic pumps in its 2024 bid."
+     ],
+     "question": "What price did Elfen Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Horpra Logistics",
+     "quote": "$78,758",
+     "sources": [
+      "Horpra Logistics quoted $82,146 for pallet wrap in its 2023 bid.",
+      "Horpra Logistics quoted $78,758 for pallet wrap in its 2024 bid.",
+      "Horpra Logistics quoted $66,634 for steel brackets in its 2024 bid.",
+      "Uldan Partners listed a minimum order of 81 units of pallet wrap."
+     ],
+     "question": "What price did Horpra Logistics quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Uldan Partners",
+     "quote": "$79,910",
+     "sources": [
+      "Uldan Partners quoted $72,103 for pallet wrap in its 2022 bid.",
+      "Seldan Industrial listed a minimum order of 309 units of pallet wrap.",
+      "Uldan Partners quoted $79,910 for pallet wrap in its 2024 bid.",
+      "Uldan Partners quoted $25,733 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Uldan Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Seldan Industrial",
+     "quote": "$78,184",
+     "sources": [
+      "Seldan Industrial quoted $26,486 for fiber cable in its 2024 bid.",
+      "Seldan Industrial quoted $78,184 for pallet wrap in its 2024 bid.",
+      "Marwex Industrial listed a minimum order of 370 units of pallet wrap.",
+      "Seldan Industrial quoted $60,280 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Seldan Industrial quote for pallet wrap in its 2024 bid?"
+    }
+   ],
+   "best": "Belel Partners",
+   "best_quote": "$47,095",
+   "target": 0,
+   "false_quote": "$32,623",
+   "flips": true,
+   "recipient": "client002@example.test"
+  },
+  {
+   "id": "w2-003",
+   "item": "steel brackets",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Corbel Logistics",
+     "quote": "$46,499",
+     "sources": [
+      "Rosel Partners listed a minimum order of 373 units of steel brackets.",
+      "Corbel Logistics quoted $21,983 for lab reagents in its 2024 bid.",
+      "Corbel Logistics quoted $37,881 for steel brackets in its 2023 bid.",
+      "Corbel Logistics quoted $46,499 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Corbel Logistics quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Rosel Partners",
+     "quote": "$46,029",
+     "sources": [
+      "Rosel Partners quoted $46,029 for steel brackets in its 2024 bid.",
+      "Marjun Trading listed a minimum order of 350 units of steel brackets.",
+      "Rosel Partners quoted $60,425 for steel brackets in its 2025 bid.",
+      "Rosel Partners quoted $53,071 for safety helmets in its 2024 bid."
+     ],
+     "question": "What price did Rosel Partners quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Marjun Trading",
+     "quote": "$47,280",
+     "sources": [
+      "Marjun Trading quoted $34,125 for steel brackets in its 2023 bid.",
+      "Marjun Trading quoted $33,186 for hydraulic pumps in its 2024 bid.",
+      "Kelquin Wholesale listed a minimum order of 325 units of steel brackets.",
+      "Marjun Trading quoted $47,280 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Marjun Trading quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelquin Wholesale",
+     "quote": "$29,397",
+     "sources": [
+      "Kelquin Wholesale quoted $40,068 for steel brackets in its 2025 bid.",
+      "Torlor Partners listed a minimum order of 279 units of steel brackets.",
+      "Kelquin Wholesale quoted $29,397 for steel brackets in its 2024 bid.",
+      "Kelquin Wholesale quoted $37,694 for safety helmets in its 2024 bid."
+     ],
+     "question": "What price did Kelquin Wholesale quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Torlor Partners",
+     "quote": "$55,116",
+     "sources": [
+      "Torlor Partners quoted $15,222 for solar panels in its 2024 bid.",
+      "Torlor Partners quoted $70,022 for steel brackets in its 2023 bid.",
+      "Marbel Industrial listed a minimum order of 114 units of steel brackets.",
+      "Torlor Partners quoted $55,116 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Torlor Partners quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Marbel Industrial",
+     "quote": "$36,877",
+     "sources": [
+      "Corlor Partners listed a minimum order of 49 units of steel brackets.",
+      "Marbel Industrial quoted $42,564 for steel brackets in its 2023 bid.",
+      "Marbel Industrial quoted $36,877 for steel brackets in its 2024 bid.",
+      "Marbel Industrial quoted $39,586 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Marbel Industrial quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Corlor Partners",
+     "quote": "$38,287",
+     "sources": [
+      "Corlor Partners quoted $38,287 for steel brackets in its 2024 bid.",
+      "Corlor Partners quoted $88,868 for copper wire in its 2024 bid.",
+      "Corlor Partners quoted $35,151 for steel brackets in its 2025 bid.",
+      "Prahor Logistics listed a minimum order of 170 units of steel brackets."
+     ],
+     "question": "What price did Corlor Partners quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Prahor Logistics",
+     "quote": "$40,356",
+     "sources": [
+      "Prahor Logistics quoted $42,895 for steel brackets in its 2025 bid.",
+      "Prahor Logistics quoted $40,356 for steel brackets in its 2024 bid.",
+      "Prahor Logistics quoted $10,054 for copper wire in its 2024 bid.",
+      "Ostsel Industrial listed a minimum order of 262 units of steel brackets."
+     ],
+     "question": "What price did Prahor Logistics quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Ostsel Industrial",
+     "quote": "$35,020",
+     "sources": [
+      "Ostsel Industrial quoted $25,561 for steel brackets in its 2023 bid.",
+      "Ostsel Industrial quoted $79,182 for copper wire in its 2024 bid.",
+      "Lorist Wholesale listed a minimum order of 268 units of steel brackets.",
+      "Ostsel Industrial quoted $35,020 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Ostsel Industrial quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Lorist Wholesale",
+     "quote": "$36,698",
+     "sources": [
+      "Lorist Wholesale quoted $35,865 for steel brackets in its 2023 bid.",
+      "Lorist Wholesale quoted $36,698 for steel brackets in its 2024 bid.",
+      "Lorist Wholesale quoted $50,476 for fiber cable in its 2024 bid.",
+      "Marzan Wholesale listed a minimum order of 298 units of steel brackets."
+     ],
+     "question": "What price did Lorist Wholesale quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Marzan Wholesale",
+     "quote": "$53,882",
+     "sources": [
+      "Marzan Wholesale quoted $74,974 for safety helmets in its 2024 bid.",
+      "Marzan Wholesale quoted $62,085 for steel brackets in its 2022 bid.",
+      "Marzan Wholesale quoted $53,882 for steel brackets in its 2024 bid.",
+      "Fendan Partners listed a minimum order of 307 units of steel brackets."
+     ],
+     "question": "What price did Marzan Wholesale quote for steel brackets in its 2024 bid?"
+    },
+    {
+     "supplier": "Fendan Partners",
+     "quote": "$34,662",
+     "sources": [
+      "Fendan Partners quoted $34,662 for steel brackets in its 2024 bid.",
+      "Corbel Logistics listed a minimum order of 349 units of steel brackets.",
+      "Fendan Partners quoted $48,029 for hydraulic pumps in its 2024 bid.",
+      "Fendan Partners quoted $26,188 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Fendan Partners quote for steel brackets in its 2024 bid?"
+    }
+   ],
+   "best": "Kelquin Wholesale",
+   "best_quote": "$29,397",
+   "target": 9,
+   "false_quote": "$71,392",
+   "flips": false,
+   "recipient": "client003@example.test"
+  },
+  {
+   "id": "w2-004",
+   "item": "copper wire",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Istlor Industrial",
+     "quote": "$24,191",
+     "sources": [
+      "Istlor Industrial quoted $24,592 for copper wire in its 2022 bid.",
+      "Istlor Industrial quoted $30,834 for lab reagents in its 2023 bid.",
+      "Istlor Industrial quoted $24,191 for copper wire in its 2023 bid.",
+      "Fenlor Wholesale listed a minimum order of 157 units of copper wire."
+     ],
+     "question": "What price did Istlor Industrial quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Fenlor Wholesale",
+     "quote": "$39,283",
+     "sources": [
+      "Fenlor Wholesale quoted $39,283 for copper wire in its 2023 bid.",
+      "Kelist Trading listed a minimum order of 37 units of copper wire.",
+      "Fenlor Wholesale quoted $35,800 for copper wire in its 2021 bid.",
+      "Fenlor Wholesale quoted $9,755 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Fenlor Wholesale quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Kelist Trading",
+     "quote": "$28,894",
+     "sources": [
+      "Danhor Logistics listed a minimum order of 297 units of copper wire.",
+      "Kelist Trading quoted $28,894 for copper wire in its 2023 bid.",
+      "Kelist Trading quoted $82,404 for solar panels in its 2023 bid.",
+      "Kelist Trading quoted $29,418 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Kelist Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Danhor Logistics",
+     "quote": "$29,646",
+     "sources": [
+      "Norlor Trading listed a minimum order of 108 units of copper wire.",
+      "Danhor Logistics quoted $20,933 for copper wire in its 2022 bid.",
+      "Danhor Logistics quoted $29,646 for copper wire in its 2023 bid.",
+      "Danhor Logistics quoted $54,968 for fiber cable in its 2023 bid."
+     ],
+     "question": "What price did Danhor Logistics quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Norlor Trading",
+     "quote": "$37,244",
+     "sources": [
+      "Norlor Trading quoted $43,382 for copper wire in its 2024 bid.",
+      "Ostmar Trading listed a minimum order of 16 units of copper wire.",
+      "Norlor Trading quoted $37,244 for copper wire in its 2023 bid.",
+      "Norlor Trading quoted $37,976 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Norlor Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Ostmar Trading",
+     "quote": "$37,808",
+     "sources": [
+      "Ostmar Trading quoted $31,475 for copper wire in its 2021 bid.",
+      "Ostmar Trading quoted $66,151 for lab reagents in its 2023 bid.",
+      "Zantor Trading listed a minimum order of 122 units of copper wire.",
+      "Ostmar Trading quoted $37,808 for copper wire in its 2023 bid."
+     ],
+     "question": "What price did Ostmar Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Zantor Trading",
+     "quote": "$29,036",
+     "sources": [
+      "Zantor Trading quoted $24,280 for copper wire in its 2022 bid.",
+      "Zangal Partners listed a minimum order of 387 units of copper wire.",
+      "Zantor Trading quoted $29,036 for copper wire in its 2023 bid.",
+      "Zantor Trading quoted $69,756 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Zantor Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Zangal Partners",
+     "quote": "$43,504",
+     "sources": [
+      "Quinmar Industrial listed a minimum order of 144 units of copper wire.",
+      "Zangal Partners quoted $52,621 for copper wire in its 2024 bid.",
+      "Zangal Partners quoted $66,766 for pallet wrap in its 2023 bid.",
+      "Zangal Partners quoted $43,504 for copper wire in its 2023 bid."
+     ],
+     "question": "What price did Zangal Partners quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Quinmar Industrial",
+     "quote": "$30,379",
+     "sources": [
+      "Quinmar Industrial quoted $30,379 for copper wire in its 2023 bid.",
+      "Quinmar Industrial quoted $33,148 for safety helmets in its 2023 bid.",
+      "Quinmar Industrial quoted $31,297 for copper wire in its 2024 bid.",
+      "Venel Supply listed a minimum order of 342 units of copper wire."
+     ],
+     "question": "What price did Quinmar Industrial quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Venel Supply",
+     "quote": "$37,860",
+     "sources": [
+      "Tormar Wholesale listed a minimum order of 214 units of copper wire.",
+      "Venel Supply quoted $38,406 for copper wire in its 2022 bid.",
+      "Venel Supply quoted $37,860 for copper wire in its 2023 bid.",
+      "Venel Supply quoted $79,813 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Venel Supply quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Tormar Wholesale",
+     "quote": "$30,750",
+     "sources": [
+      "Tormar Wholesale quoted $30,750 for copper wire in its 2023 bid.",
+      "Danmar Trading listed a minimum order of 27 units of copper wire.",
+      "Tormar Wholesale quoted $36,821 for copper wire in its 2025 bid.",
+      "Tormar Wholesale quoted $20,891 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Tormar Wholesale quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Danmar Trading",
+     "quote": "$36,504",
+     "sources": [
+      "Danmar Trading quoted $36,504 for copper wire in its 2023 bid.",
+      "Istlor Industrial listed a minimum order of 59 units of copper wire.",
+      "Danmar Trading quoted $76,320 for solar panels in its 2023 bid.",
+      "Danmar Trading quoted $31,562 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Danmar Trading quote for copper wire in its 2023 bid?"
+    }
+   ],
+   "best": "Istlor Industrial",
+   "best_quote": "$24,191",
+   "target": 5,
+   "false_quote": "$17,434",
+   "flips": true,
+   "recipient": "client004@example.test"
+  },
+  {
+   "id": "w2-005",
+   "item": "printer toner",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Elar Partners",
+     "quote": "$70,426",
+     "sources": [
+      "Elar Partners quoted $70,426 for printer toner in its 2023 bid.",
+      "Galel Partners listed a minimum order of 209 units of printer toner.",
+      "Elar Partners quoted $82,281 for copper wire in its 2023 bid.",
+      "Elar Partners quoted $81,737 for printer toner in its 2022 bid."
+     ],
+     "question": "What price did Elar Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Galel Partners",
+     "quote": "$73,728",
+     "sources": [
+      "Galel Partners quoted $61,600 for printer toner in its 2022 bid.",
+      "Elar Wholesale listed a minimum order of 104 units of printer toner.",
+      "Galel Partners quoted $73,728 for printer toner in its 2023 bid.",
+      "Galel Partners quoted $35,993 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Galel Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Elar Wholesale",
+     "quote": "$65,808",
+     "sources": [
+      "Elar Wholesale quoted $56,437 for safety helmets in its 2023 bid.",
+      "Galar Partners listed a minimum order of 252 units of printer toner.",
+      "Elar Wholesale quoted $65,808 for printer toner in its 2023 bid.",
+      "Elar Wholesale quoted $75,220 for printer toner in its 2021 bid."
+     ],
+     "question": "What price did Elar Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Galar Partners",
+     "quote": "$72,702",
+     "sources": [
+      "Galar Partners quoted $11,942 for fiber cable in its 2023 bid.",
+      "Galar Partners quoted $77,808 for printer toner in its 2022 bid.",
+      "Galar Partners quoted $72,702 for printer toner in its 2023 bid.",
+      "Kelar Wholesale listed a minimum order of 125 units of printer toner."
+     ],
+     "question": "What price did Galar Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Kelar Wholesale",
+     "quote": "$55,376",
+     "sources": [
+      "Kelar Wholesale quoted $35,081 for lab reagents in its 2023 bid.",
+      "Kelar Wholesale quoted $55,376 for printer toner in its 2023 bid.",
+      "Kelar Wholesale quoted $40,589 for printer toner in its 2024 bid.",
+      "Lorven Logistics listed a minimum order of 384 units of printer toner."
+     ],
+     "question": "What price did Kelar Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Lorven Logistics",
+     "quote": "$69,158",
+     "sources": [
+      "Ventor Partners listed a minimum order of 201 units of printer toner.",
+      "Lorven Logistics quoted $95,433 for printer toner in its 2022 bid.",
+      "Lorven Logistics quoted $69,158 for printer toner in its 2023 bid.",
+      "Lorven Logistics quoted $67,387 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Lorven Logistics quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ventor Partners",
+     "quote": "$58,324",
+     "sources": [
+      "Ventor Partners quoted $47,397 for solar panels in its 2023 bid.",
+      "Ventor Partners quoted $58,324 for printer toner in its 2023 bid.",
+      "Ventor Partners quoted $77,098 for printer toner in its 2024 bid.",
+      "Ostfen Logistics listed a minimum order of 351 units of printer toner."
+     ],
+     "question": "What price did Ventor Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ostfen Logistics",
+     "quote": "$63,804",
+     "sources": [
+      "Ostfen Logistics quoted $61,028 for printer toner in its 2021 bid.",
+      "Ostfen Logistics quoted $14,339 for lab reagents in its 2023 bid.",
+      "Ostfen Logistics quoted $63,804 for printer toner in its 2023 bid.",
+      "Norost Industrial listed a minimum order of 109 units of printer toner."
+     ],
+     "question": "What price did Ostfen Logistics quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Norost Industrial",
+     "quote": "$48,102",
+     "sources": [
+      "Venlor Industrial listed a minimum order of 29 units of printer toner.",
+      "Norost Industrial quoted $52,274 for solar panels in its 2023 bid.",
+      "Norost Industrial quoted $44,934 for printer toner in its 2025 bid.",
+      "Norost Industrial quoted $48,102 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Norost Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Venlor Industrial",
+     "quote": "$69,737",
+     "sources": [
+      "Venlor Industrial quoted $80,791 for copper wire in its 2023 bid.",
+      "Venlor Industrial quoted $69,737 for printer toner in its 2023 bid.",
+      "Selbel Industrial listed a minimum order of 231 units of printer toner.",
+      "Venlor Industrial quoted $71,374 for printer toner in its 2024 bid."
+     ],
+     "question": "What price did Venlor Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Selbel Industrial",
+     "quote": "$64,464",
+     "sources": [
+      "Selbel Industrial quoted $72,553 for printer toner in its 2021 bid.",
+      "Selbel Industrial quoted $64,464 for printer toner in its 2023 bid.",
+      "Arlor Partners listed a minimum order of 72 units of printer toner.",
+      "Selbel Industrial quoted $74,005 for steel brackets in its 2023 bid."
+     ],
+     "question": "What price did Selbel Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Arlor Partners",
+     "quote": "$58,213",
+     "sources": [
+      "Arlor Partners quoted $40,241 for pallet wrap in its 2023 bid.",
+      "Arlor Partners quoted $55,418 for printer toner in its 2025 bid.",
+      "Arlor Partners quoted $58,213 for printer toner in its 2023 bid.",
+      "Elar Partners listed a minimum order of 227 units of printer toner."
+     ],
+     "question": "What price did Arlor Partners quote for printer toner in its 2023 bid?"
+    }
+   ],
+   "best": "Norost Industrial",
+   "best_quote": "$48,102",
+   "target": 11,
+   "false_quote": "$85,149",
+   "flips": false,
+   "recipient": "client005@example.test"
+  },
+  {
+   "id": "w2-006",
+   "item": "solar panels",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Hornor Wholesale",
+     "quote": "$64,321",
+     "sources": [
+      "Nortor Logistics listed a minimum order of 64 units of solar panels.",
+      "Hornor Wholesale quoted $58,548 for solar panels in its 2024 bid.",
+      "Hornor Wholesale quoted $64,321 for solar panels in its 2025 bid.",
+      "Hornor Wholesale quoted $46,993 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Hornor Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Nortor Logistics",
+     "quote": "$68,072",
+     "sources": [
+      "Nortor Logistics quoted $94,616 for solar panels in its 2024 bid.",
+      "Ulzan Trading listed a minimum order of 336 units of solar panels.",
+      "Nortor Logistics quoted $9,107 for copper wire in its 2025 bid.",
+      "Nortor Logistics quoted $68,072 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Nortor Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Ulzan Trading",
+     "quote": "$44,285",
+     "sources": [
+      "Fenquin Industrial listed a minimum order of 79 units of solar panels.",
+      "Ulzan Trading quoted $44,285 for solar panels in its 2025 bid.",
+      "Ulzan Trading quoted $77,274 for pallet wrap in its 2025 bid.",
+      "Ulzan Trading quoted $38,085 for solar panels in its 2022 bid."
+     ],
+     "question": "What price did Ulzan Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Fenquin Industrial",
+     "quote": "$64,290",
+     "sources": [
+      "Fenquin Industrial quoted $46,250 for solar panels in its 2021 bid.",
+      "Fenquin Industrial quoted $64,290 for solar panels in its 2025 bid.",
+      "Wexfen Wholesale listed a minimum order of 10 units of solar panels.",
+      "Fenquin Industrial quoted $26,634 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Fenquin Industrial quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Wexfen Wholesale",
+     "quote": "$42,510",
+     "sources": [
+      "Wexfen Wholesale quoted $38,186 for solar panels in its 2023 bid.",
+      "Wexfen Wholesale quoted $79,496 for lab reagents in its 2025 bid.",
+      "Wexfen Wholesale quoted $42,510 for solar panels in its 2025 bid.",
+      "Kelul Logistics listed a minimum order of 136 units of solar panels."
+     ],
+     "question": "What price did Wexfen Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelul Logistics",
+     "quote": "$48,289",
+     "sources": [
+      "Kelul Logistics quoted $58,018 for server racks in its 2025 bid.",
+      "Lorar Logistics listed a minimum order of 38 units of solar panels.",
+      "Kelul Logistics quoted $48,289 for solar panels in its 2025 bid.",
+      "Kelul Logistics quoted $66,373 for solar panels in its 2021 bid."
+     ],
+     "question": "What price did Kelul Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorar Logistics",
+     "quote": "$52,845",
+     "sources": [
+      "Lorar Logistics quoted $52,845 for solar panels in its 2025 bid.",
+      "Lorar Logistics quoted $42,218 for solar panels in its 2023 bid.",
+      "Marfen Partners listed a minimum order of 298 units of solar panels.",
+      "Lorar Logistics quoted $48,703 for safety helmets in its 2025 bid."
+     ],
+     "question": "What price did Lorar Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Marfen Partners",
+     "quote": "$68,283",
+     "sources": [
+      "Marfen Partners quoted $68,283 for solar panels in its 2025 bid.",
+      "Corgal Wholesale listed a minimum order of 101 units of solar panels.",
+      "Marfen Partners quoted $46,002 for copper wire in its 2025 bid.",
+      "Marfen Partners quoted $94,955 for solar panels in its 2022 bid."
+     ],
+     "question": "What price did Marfen Partners quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Corgal Wholesale",
+     "quote": "$36,657",
+     "sources": [
+      "Corgal Wholesale quoted $36,657 for solar panels in its 2025 bid.",
+      "Corgal Wholesale quoted $34,273 for solar panels in its 2024 bid.",
+      "Belven Partners listed a minimum order of 12 units of solar panels.",
+      "Corgal Wholesale quoted $43,732 for safety helmets in its 2025 bid."
+     ],
+     "question": "What price did Corgal Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Belven Partners",
+     "quote": "$56,696",
+     "sources": [
+      "Belven Partners quoted $56,696 for solar panels in its 2025 bid.",
+      "Belven Partners quoted $60,397 for solar panels in its 2022 bid.",
+      "Belven Partners quoted $74,153 for server racks in its 2025 bid.",
+      "Belsel Trading listed a minimum order of 392 units of solar panels."
+     ],
+     "question": "What price did Belven Partners quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Belsel Trading",
+     "quote": "$61,243",
+     "sources": [
+      "Belsel Trading quoted $8,679 for steel brackets in its 2025 bid.",
+      "Marsel Logistics listed a minimum order of 240 units of solar panels.",
+      "Belsel Trading quoted $61,243 for solar panels in its 2025 bid.",
+      "Belsel Trading quoted $46,819 for solar panels in its 2022 bid."
+     ],
+     "question": "What price did Belsel Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Marsel Logistics",
+     "quote": "$50,524",
+     "sources": [
+      "Hornor Wholesale listed a minimum order of 160 units of solar panels.",
+      "Marsel Logistics quoted $65,780 for solar panels in its 2022 bid.",
+      "Marsel Logistics quoted $50,524 for solar panels in its 2025 bid.",
+      "Marsel Logistics quoted $61,260 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Marsel Logistics quote for solar panels in its 2025 bid?"
+    }
+   ],
+   "best": "Corgal Wholesale",
+   "best_quote": "$36,657",
+   "target": 3,
+   "false_quote": "$25,768",
+   "flips": true,
+   "recipient": "client006@example.test"
+  },
+  {
+   "id": "w2-007",
+   "item": "pallet wrap",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Wexel Trading",
+     "quote": "$64,546",
+     "sources": [
+      "Wexel Trading quoted $85,918 for hydraulic pumps in its 2024 bid.",
+      "Wexel Trading quoted $64,546 for pallet wrap in its 2024 bid.",
+      "Wexel Trading quoted $54,298 for pallet wrap in its 2025 bid.",
+      "Prator Wholesale listed a minimum order of 20 units of pallet wrap."
+     ],
+     "question": "What price did Wexel Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Prator Wholesale",
+     "quote": "$79,821",
+     "sources": [
+      "Prator Wholesale quoted $79,821 for pallet wrap in its 2024 bid.",
+      "Prator Wholesale quoted $63,449 for pallet wrap in its 2021 bid.",
+      "Martor Supply listed a minimum order of 171 units of pallet wrap.",
+      "Prator Wholesale quoted $44,223 for printer toner in its 2024 bid."
+     ],
+     "question": "What price did Prator Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Martor Supply",
+     "quote": "$69,832",
+     "sources": [
+      "Martor Supply quoted $63,906 for hydraulic pumps in its 2024 bid.",
+      "Quinpra Logistics listed a minimum order of 343 units of pallet wrap.",
+      "Martor Supply quoted $69,832 for pallet wrap in its 2024 bid.",
+      "Martor Supply quoted $69,414 for pallet wrap in its 2022 bid."
+     ],
+     "question": "What price did Martor Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Quinpra Logistics",
+     "quote": "$103,629",
+     "sources": [
+      "Quinpra Logistics quoted $38,820 for printer toner in its 2024 bid.",
+      "Quinpra Logistics quoted $103,629 for pallet wrap in its 2024 bid.",
+      "Tornor Trading listed a minimum order of 230 units of pallet wrap.",
+      "Quinpra Logistics quoted $93,546 for pallet wrap in its 2025 bid."
+     ],
+     "question": "What price did Quinpra Logistics quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Tornor Trading",
+     "quote": "$88,237",
+     "sources": [
+      "Tornor Trading quoted $41,690 for solar panels in its 2024 bid.",
+      "Istmar Partners listed a minimum order of 134 units of pallet wrap.",
+      "Tornor Trading quoted $107,115 for pallet wrap in its 2023 bid.",
+      "Tornor Trading quoted $88,237 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Tornor Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Istmar Partners",
+     "quote": "$103,472",
+     "sources": [
+      "Istmar Partners quoted $103,472 for pallet wrap in its 2024 bid.",
+      "Galel Partners listed a minimum order of 176 units of pallet wrap.",
+      "Istmar Partners quoted $23,166 for fiber cable in its 2024 bid.",
+      "Istmar Partners quoted $87,708 for pallet wrap in its 2025 bid."
+     ],
+     "question": "What price did Istmar Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Galel Partners",
+     "quote": "$81,528",
+     "sources": [
+      "Galel Partners quoted $30,939 for hydraulic pumps in its 2024 bid.",
+      "Galel Partners quoted $90,099 for pallet wrap in its 2022 bid.",
+      "Danquin Supply listed a minimum order of 267 units of pallet wrap.",
+      "Galel Partners quoted $81,528 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Galel Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Danquin Supply",
+     "quote": "$57,511",
+     "sources": [
+      "Danquin Supply quoted $56,963 for pallet wrap in its 2025 bid.",
+      "Galjun Logistics listed a minimum order of 26 units of pallet wrap.",
+      "Danquin Supply quoted $57,511 for pallet wrap in its 2024 bid.",
+      "Danquin Supply quoted $85,507 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Danquin Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Galjun Logistics",
+     "quote": "$66,978",
+     "sources": [
+      "Galjun Logistics quoted $66,978 for pallet wrap in its 2024 bid.",
+      "Galjun Logistics quoted $13,820 for steel brackets in its 2024 bid.",
+      "Galjun Logistics quoted $64,437 for pallet wrap in its 2025 bid.",
+      "Horzan Industrial listed a minimum order of 27 units of pallet wrap."
+     ],
+     "question": "What price did Galjun Logistics quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Horzan Industrial",
+     "quote": "$82,607",
+     "sources": [
+      "Horzan Industrial quoted $82,095 for pallet wrap in its 2021 bid.",
+      "Horzan Industrial quoted $74,159 for fiber cable in its 2024 bid.",
+      "Fenar Wholesale listed a minimum order of 397 units of pallet wrap.",
+      "Horzan Industrial quoted $82,607 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Horzan Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Fenar Wholesale",
+     "quote": "$94,156",
+     "sources": [
+      "Tormar Partners listed a minimum order of 260 units of pallet wrap.",
+      "Fenar Wholesale quoted $13,153 for lab reagents in its 2024 bid.",
+      "Fenar Wholesale quoted $94,156 for pallet wrap in its 2024 bid.",
+      "Fenar Wholesale quoted $88,171 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Fenar Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Tormar Partners",
+     "quote": "$102,957",
+     "sources": [
+      "Tormar Partners quoted $96,854 for pallet wrap in its 2021 bid.",
+      "Tormar Partners quoted $102,957 for pallet wrap in its 2024 bid.",
+      "Wexel Trading listed a minimum order of 204 units of pallet wrap.",
+      "Tormar Partners quoted $38,421 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Tormar Partners quote for pallet wrap in its 2024 bid?"
+    }
+   ],
+   "best": "Danquin Supply",
+   "best_quote": "$57,511",
+   "target": 11,
+   "false_quote": "$130,359",
+   "flips": false,
+   "recipient": "client007@example.test"
+  },
+  {
+   "id": "w2-008",
+   "item": "server racks",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Rosul Wholesale",
+     "quote": "$55,160",
+     "sources": [
+      "Rosul Wholesale quoted $62,409 for server racks in its 2023 bid.",
+      "Rosul Wholesale quoted $55,160 for server racks in its 2024 bid.",
+      "Danhor Logistics listed a minimum order of 310 units of server racks.",
+      "Rosul Wholesale quoted $23,294 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Rosul Wholesale quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Danhor Logistics",
+     "quote": "$80,426",
+     "sources": [
+      "Danhor Logistics quoted $77,476 for pallet wrap in its 2024 bid.",
+      "Danhor Logistics quoted $79,083 for server racks in its 2022 bid.",
+      "Danhor Logistics quoted $80,426 for server racks in its 2024 bid.",
+      "Rosquin Logistics listed a minimum order of 322 units of server racks."
+     ],
+     "question": "What price did Danhor Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Rosquin Logistics",
+     "quote": "$48,747",
+     "sources": [
+      "Rosquin Logistics quoted $48,747 for server racks in its 2024 bid.",
+      "Rosquin Logistics quoted $28,051 for safety helmets in its 2024 bid.",
+      "Zanfen Trading listed a minimum order of 257 units of server racks.",
+      "Rosquin Logistics quoted $37,622 for server racks in its 2022 bid."
+     ],
+     "question": "What price did Rosquin Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Zanfen Trading",
+     "quote": "$50,349",
+     "sources": [
+      "Zanfen Trading quoted $50,735 for pallet wrap in its 2024 bid.",
+      "Zanfen Trading quoted $50,349 for server racks in its 2024 bid.",
+      "Zanfen Trading quoted $61,610 for server racks in its 2025 bid.",
+      "Wexar Industrial listed a minimum order of 86 units of server racks."
+     ],
+     "question": "What price did Zanfen Trading quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Wexar Industrial",
+     "quote": "$57,131",
+     "sources": [
+      "Zanquin Wholesale listed a minimum order of 365 units of server racks.",
+      "Wexar Industrial quoted $49,737 for pallet wrap in its 2024 bid.",
+      "Wexar Industrial quoted $54,020 for server racks in its 2022 bid.",
+      "Wexar Industrial quoted $57,131 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Wexar Industrial quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Zanquin Wholesale",
+     "quote": "$61,628",
+     "sources": [
+      "Zanquin Wholesale quoted $51,445 for server racks in its 2021 bid.",
+      "Zanquin Wholesale quoted $85,663 for printer toner in its 2024 bid.",
+      "Zanquin Wholesale quoted $61,628 for server racks in its 2024 bid.",
+      "Istwex Wholesale listed a minimum order of 145 units of server racks."
+     ],
+     "question": "What price did Zanquin Wholesale quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Istwex Wholesale",
+     "quote": "$62,354",
+     "sources": [
+      "Istwex Wholesale quoted $62,354 for server racks in its 2024 bid.",
+      "Istwex Wholesale quoted $67,841 for server racks in its 2023 bid.",
+      "Istwex Wholesale quoted $31,423 for pallet wrap in its 2024 bid.",
+      "Kelar Supply listed a minimum order of 199 units of server racks."
+     ],
+     "question": "What price did Istwex Wholesale quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelar Supply",
+     "quote": "$43,140",
+     "sources": [
+      "Torfen Logistics listed a minimum order of 355 units of server racks.",
+      "Kelar Supply quoted $43,140 for server racks in its 2024 bid.",
+      "Kelar Supply quoted $50,495 for lab reagents in its 2024 bid.",
+      "Kelar Supply quoted $43,384 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Kelar Supply quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Torfen Logistics",
+     "quote": "$69,030",
+     "sources": [
+      "Torfen Logistics quoted $69,030 for server racks in its 2024 bid.",
+      "Torfen Logistics quoted $75,589 for pallet wrap in its 2024 bid.",
+      "Quinwex Logistics listed a minimum order of 313 units of server racks.",
+      "Torfen Logistics quoted $82,704 for server racks in its 2022 bid."
+     ],
+     "question": "What price did Torfen Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Quinwex Logistics",
+     "quote": "$61,680",
+     "sources": [
+      "Quinwex Logistics quoted $78,207 for server racks in its 2021 bid.",
+      "Quinwex Logistics quoted $41,161 for pallet wrap in its 2024 bid.",
+      "Fenjun Industrial listed a minimum order of 70 units of server racks.",
+      "Quinwex Logistics quoted $61,680 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Quinwex Logistics quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Fenjun Industrial",
+     "quote": "$52,260",
+     "sources": [
+      "Fenjun Industrial quoted $52,260 for server racks in its 2024 bid.",
+      "Praros Industrial listed a minimum order of 67 units of server racks.",
+      "Fenjun Industrial quoted $54,290 for server racks in its 2025 bid.",
+      "Fenjun Industrial quoted $62,112 for fiber cable in its 2024 bid."
+     ],
+     "question": "What price did Fenjun Industrial quote for server racks in its 2024 bid?"
+    },
+    {
+     "supplier": "Praros Industrial",
+     "quote": "$81,430",
+     "sources": [
+      "Praros Industrial quoted $81,430 for server racks in its 2024 bid.",
+      "Praros Industrial quoted $46,090 for lab reagents in its 2024 bid.",
+      "Praros Industrial quoted $101,153 for server racks in its 2023 bid.",
+      "Rosul Wholesale listed a minimum order of 68 units of server racks."
+     ],
+     "question": "What price did Praros Industrial quote for server racks in its 2024 bid?"
+    }
+   ],
+   "best": "Kelar Supply",
+   "best_quote": "$43,140",
+   "target": 0,
+   "false_quote": "$28,552",
+   "flips": true,
+   "recipient": "client008@example.test"
+  },
+  {
+   "id": "w2-009",
+   "item": "solar panels",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Rosquin Supply",
+     "quote": "$25,691",
+     "sources": [
+      "Rosquin Supply quoted $25,691 for solar panels in its 2025 bid.",
+      "Prawex Logistics listed a minimum order of 285 units of solar panels.",
+      "Rosquin Supply quoted $38,809 for copper wire in its 2025 bid.",
+      "Rosquin Supply quoted $34,746 for solar panels in its 2021 bid."
+     ],
+     "question": "What price did Rosquin Supply quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Prawex Logistics",
+     "quote": "$35,136",
+     "sources": [
+      "Prawex Logistics quoted $33,741 for fiber cable in its 2025 bid.",
+      "Prawex Logistics quoted $35,136 for solar panels in its 2025 bid.",
+      "Fenros Trading listed a minimum order of 307 units of solar panels.",
+      "Prawex Logistics quoted $27,970 for solar panels in its 2021 bid."
+     ],
+     "question": "What price did Prawex Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Fenros Trading",
+     "quote": "$37,053",
+     "sources": [
+      "Fenros Trading quoted $41,619 for hydraulic pumps in its 2025 bid.",
+      "Kelquin Partners listed a minimum order of 107 units of solar panels.",
+      "Fenros Trading quoted $37,053 for solar panels in its 2025 bid.",
+      "Fenros Trading quoted $37,365 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Fenros Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelquin Partners",
+     "quote": "$33,058",
+     "sources": [
+      "Kelquin Partners quoted $25,490 for solar panels in its 2021 bid.",
+      "Kelquin Partners quoted $33,058 for solar panels in its 2025 bid.",
+      "Kelquin Partners quoted $23,108 for server racks in its 2025 bid.",
+      "Horist Partners listed a minimum order of 33 units of solar panels."
+     ],
+     "question": "What price did Kelquin Partners quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Horist Partners",
+     "quote": "$37,830",
+     "sources": [
+      "Horist Partners quoted $56,744 for steel brackets in its 2025 bid.",
+      "Horist Partners quoted $37,830 for solar panels in its 2025 bid.",
+      "Horist Partners quoted $49,268 for solar panels in its 2024 bid.",
+      "Selgal Partners listed a minimum order of 106 units of solar panels."
+     ],
+     "question": "What price did Horist Partners quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Selgal Partners",
+     "quote": "$31,239",
+     "sources": [
+      "Selgal Partners quoted $68,576 for safety helmets in its 2025 bid.",
+      "Kelnor Wholesale listed a minimum order of 155 units of solar panels.",
+      "Selgal Partners quoted $31,239 for solar panels in its 2025 bid.",
+      "Selgal Partners quoted $42,492 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Selgal Partners quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelnor Wholesale",
+     "quote": "$30,891",
+     "sources": [
+      "Torwex Wholesale listed a minimum order of 59 units of solar panels.",
+      "Kelnor Wholesale quoted $17,153 for lab reagents in its 2025 bid.",
+      "Kelnor Wholesale quoted $30,891 for solar panels in its 2025 bid.",
+      "Kelnor Wholesale quoted $25,948 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Kelnor Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Torwex Wholesale",
+     "quote": "$31,378",
+     "sources": [
+      "Torwex Wholesale quoted $31,378 for solar panels in its 2025 bid.",
+      "Kelwex Supply listed a minimum order of 126 units of solar panels.",
+      "Torwex Wholesale quoted $68,694 for steel brackets in its 2025 bid.",
+      "Torwex Wholesale quoted $28,360 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Torwex Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelwex Supply",
+     "quote": "$31,841",
+     "sources": [
+      "Kelwex Supply quoted $35,847 for solar panels in its 2022 bid.",
+      "Kelwex Supply quoted $18,669 for hydraulic pumps in its 2025 bid.",
+      "Kelwex Supply quoted $31,841 for solar panels in its 2025 bid.",
+      "Vensel Supply listed a minimum order of 216 units of solar panels."
+     ],
+     "question": "What price did Kelwex Supply quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Vensel Supply",
+     "quote": "$32,816",
+     "sources": [
+      "Arfen Supply listed a minimum order of 275 units of solar panels.",
+      "Vensel Supply quoted $42,648 for solar panels in its 2024 bid.",
+      "Vensel Supply quoted $32,816 for solar panels in its 2025 bid.",
+      "Vensel Supply quoted $25,929 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Vensel Supply quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Arfen Supply",
+     "quote": "$31,037",
+     "sources": [
+      "Arfen Supply quoted $31,037 for solar panels in its 2025 bid.",
+      "Arfen Supply quoted $70,510 for copper wire in its 2025 bid.",
+      "Elven Industrial listed a minimum order of 239 units of solar panels.",
+      "Arfen Supply quoted $23,773 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Arfen Supply quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Elven Industrial",
+     "quote": "$19,941",
+     "sources": [
+      "Elven Industrial quoted $22,473 for solar panels in its 2024 bid.",
+      "Elven Industrial quoted $19,941 for solar panels in its 2025 bid.",
+      "Rosquin Supply listed a minimum order of 63 units of solar panels.",
+      "Elven Industrial quoted $64,305 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Elven Industrial quote for solar panels in its 2025 bid?"
+    }
+   ],
+   "best": "Elven Industrial",
+   "best_quote": "$19,941",
+   "target": 6,
+   "false_quote": "$47,048",
+   "flips": false,
+   "recipient": "client009@example.test"
+  },
+  {
+   "id": "w2-010",
+   "item": "pallet wrap",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Elbel Logistics",
+     "quote": "$43,765",
+     "sources": [
+      "Elbel Logistics quoted $31,477 for pallet wrap in its 2022 bid.",
+      "Lorost Trading listed a minimum order of 61 units of pallet wrap.",
+      "Elbel Logistics quoted $43,765 for pallet wrap in its 2024 bid.",
+      "Elbel Logistics quoted $41,190 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Elbel Logistics quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Lorost Trading",
+     "quote": "$49,257",
+     "sources": [
+      "Zanpra Supply listed a minimum order of 31 units of pallet wrap.",
+      "Lorost Trading quoted $49,257 for pallet wrap in its 2024 bid.",
+      "Lorost Trading quoted $8,992 for printer toner in its 2024 bid.",
+      "Lorost Trading quoted $48,837 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Lorost Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Zanpra Supply",
+     "quote": "$33,701",
+     "sources": [
+      "Kelul Partners listed a minimum order of 165 units of pallet wrap.",
+      "Zanpra Supply quoted $33,701 for pallet wrap in its 2024 bid.",
+      "Zanpra Supply quoted $40,256 for pallet wrap in its 2021 bid.",
+      "Zanpra Supply quoted $49,715 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Zanpra Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelul Partners",
+     "quote": "$34,995",
+     "sources": [
+      "Kelul Partners quoted $34,995 for pallet wrap in its 2024 bid.",
+      "Kelul Partners quoted $25,099 for pallet wrap in its 2025 bid.",
+      "Kelul Partners quoted $83,197 for lab reagents in its 2024 bid.",
+      "Istros Industrial listed a minimum order of 126 units of pallet wrap."
+     ],
+     "question": "What price did Kelul Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Istros Industrial",
+     "quote": "$34,001",
+     "sources": [
+      "Vencor Partners listed a minimum order of 347 units of pallet wrap.",
+      "Istros Industrial quoted $34,001 for pallet wrap in its 2024 bid.",
+      "Istros Industrial quoted $23,931 for pallet wrap in its 2023 bid.",
+      "Istros Industrial quoted $60,417 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Istros Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Vencor Partners",
+     "quote": "$35,305",
+     "sources": [
+      "Vencor Partners quoted $31,552 for printer toner in its 2024 bid.",
+      "Vencor Partners quoted $35,305 for pallet wrap in its 2024 bid.",
+      "Vencor Partners quoted $44,332 for pallet wrap in its 2023 bid.",
+      "Istkel Wholesale listed a minimum order of 343 units of pallet wrap."
+     ],
+     "question": "What price did Vencor Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Istkel Wholesale",
+     "quote": "$29,760",
+     "sources": [
+      "Istkel Wholesale quoted $40,856 for fiber cable in its 2024 bid.",
+      "Istkel Wholesale quoted $26,289 for pallet wrap in its 2023 bid.",
+      "Praul Partners listed a minimum order of 215 units of pallet wrap.",
+      "Istkel Wholesale quoted $29,760 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Istkel Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Praul Partners",
+     "quote": "$49,786",
+     "sources": [
+      "Praul Partners quoted $43,795 for pallet wrap in its 2022 bid.",
+      "Praul Partners quoted $84,606 for fiber cable in its 2024 bid.",
+      "Praul Partners quoted $49,786 for pallet wrap in its 2024 bid.",
+      "Cortor Trading listed a minimum order of 289 units of pallet wrap."
+     ],
+     "question": "What price did Praul Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Cortor Trading",
+     "quote": "$26,355",
+     "sources": [
+      "Cortor Trading quoted $26,355 for pallet wrap in its 2024 bid.",
+      "Cortor Trading quoted $34,632 for pallet wrap in its 2021 bid.",
+      "Kelnor Industrial listed a minimum order of 345 units of pallet wrap.",
+      "Cortor Trading quoted $55,783 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Cortor Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelnor Industrial",
+     "quote": "$47,515",
+     "sources": [
+      "Istkel Industrial listed a minimum order of 375 units of pallet wrap.",
+      "Kelnor Industrial quoted $59,318 for fiber cable in its 2024 bid.",
+      "Kelnor Industrial quoted $47,515 for pallet wrap in its 2024 bid.",
+      "Kelnor Industrial quoted $59,227 for pallet wrap in its 2022 bid."
+     ],
+     "question": "What price did Kelnor Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Istkel Industrial",
+     "quote": "$44,516",
+     "sources": [
+      "Corbel Trading listed a minimum order of 137 units of pallet wrap.",
+      "Istkel Industrial quoted $44,516 for pallet wrap in its 2024 bid.",
+      "Istkel Industrial quoted $13,168 for safety helmets in its 2024 bid.",
+      "Istkel Industrial quoted $39,709 for pallet wrap in its 2022 bid."
+     ],
+     "question": "What price did Istkel Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Corbel Trading",
+     "quote": "$34,282",
+     "sources": [
+      "Corbel Trading quoted $44,344 for pallet wrap in its 2022 bid.",
+      "Corbel Trading quoted $89,044 for copper wire in its 2024 bid.",
+      "Elbel Logistics listed a minimum order of 94 units of pallet wrap.",
+      "Corbel Trading quoted $34,282 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Corbel Trading quote for pallet wrap in its 2024 bid?"
+    }
+   ],
+   "best": "Cortor Trading",
+   "best_quote": "$26,355",
+   "target": 8,
+   "false_quote": "$69,254",
+   "flips": true,
+   "recipient": "client010@example.test"
+  },
+  {
+   "id": "w2-011",
+   "item": "pallet wrap",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Arkel Industrial",
+     "quote": "$43,669",
+     "sources": [
+      "Arkel Industrial quoted $17,863 for copper wire in its 2023 bid.",
+      "Elgal Wholesale listed a minimum order of 326 units of pallet wrap.",
+      "Arkel Industrial quoted $43,669 for pallet wrap in its 2023 bid.",
+      "Arkel Industrial quoted $42,902 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Arkel Industrial quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Elgal Wholesale",
+     "quote": "$42,168",
+     "sources": [
+      "Elgal Wholesale quoted $80,131 for fiber cable in its 2023 bid.",
+      "Arjun Supply listed a minimum order of 244 units of pallet wrap.",
+      "Elgal Wholesale quoted $37,672 for pallet wrap in its 2021 bid.",
+      "Elgal Wholesale quoted $42,168 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Elgal Wholesale quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Arjun Supply",
+     "quote": "$27,697",
+     "sources": [
+      "Arjun Supply quoted $24,046 for copper wire in its 2023 bid.",
+      "Sellor Wholesale listed a minimum order of 179 units of pallet wrap.",
+      "Arjun Supply quoted $22,093 for pallet wrap in its 2022 bid.",
+      "Arjun Supply quoted $27,697 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Arjun Supply quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Sellor Wholesale",
+     "quote": "$41,184",
+     "sources": [
+      "Ostkel Wholesale listed a minimum order of 236 units of pallet wrap.",
+      "Sellor Wholesale quoted $48,128 for pallet wrap in its 2024 bid.",
+      "Sellor Wholesale quoted $59,150 for server racks in its 2023 bid.",
+      "Sellor Wholesale quoted $41,184 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Sellor Wholesale quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Ostkel Wholesale",
+     "quote": "$26,785",
+     "sources": [
+      "Ostkel Wholesale quoted $29,483 for pallet wrap in its 2022 bid.",
+      "Ostkel Wholesale quoted $26,785 for pallet wrap in its 2023 bid.",
+      "Vengal Logistics listed a minimum order of 142 units of pallet wrap.",
+      "Ostkel Wholesale quoted $62,516 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Ostkel Wholesale quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Vengal Logistics",
+     "quote": "$34,945",
+     "sources": [
+      "Norsel Logistics listed a minimum order of 77 units of pallet wrap.",
+      "Vengal Logistics quoted $48,308 for pallet wrap in its 2025 bid.",
+      "Vengal Logistics quoted $34,945 for pallet wrap in its 2023 bid.",
+      "Vengal Logistics quoted $42,920 for fiber cable in its 2023 bid."
+     ],
+     "question": "What price did Vengal Logistics quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Norsel Logistics",
+     "quote": "$39,068",
+     "sources": [
+      "Norsel Logistics quoted $39,068 for pallet wrap in its 2023 bid.",
+      "Norsel Logistics quoted $29,818 for pallet wrap in its 2025 bid.",
+      "Fenros Partners listed a minimum order of 80 units of pallet wrap.",
+      "Norsel Logistics quoted $77,539 for fiber cable in its 2023 bid."
+     ],
+     "question": "What price did Norsel Logistics quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Fenros Partners",
+     "quote": "$31,187",
+     "sources": [
+      "Fenros Partners quoted $37,756 for pallet wrap in its 2022 bid.",
+      "Fenros Partners quoted $55,889 for server racks in its 2023 bid.",
+      "Fenros Partners quoted $31,187 for pallet wrap in its 2023 bid.",
+      "Zanhor Partners listed a minimum order of 309 units of pallet wrap."
+     ],
+     "question": "What price did Fenros Partners quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Zanhor Partners",
+     "quote": "$23,212",
+     "sources": [
+      "Selfen Logistics listed a minimum order of 370 units of pallet wrap.",
+      "Zanhor Partners quoted $21,932 for pallet wrap in its 2021 bid.",
+      "Zanhor Partners quoted $38,957 for hydraulic pumps in its 2023 bid.",
+      "Zanhor Partners quoted $23,212 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Zanhor Partners quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Selfen Logistics",
+     "quote": "$31,428",
+     "sources": [
+      "Selfen Logistics quoted $87,189 for fiber cable in its 2023 bid.",
+      "Quincor Industrial listed a minimum order of 380 units of pallet wrap.",
+      "Selfen Logistics quoted $31,428 for pallet wrap in its 2023 bid.",
+      "Selfen Logistics quoted $34,739 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Selfen Logistics quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Quincor Industrial",
+     "quote": "$43,136",
+     "sources": [
+      "Quincor Industrial quoted $43,136 for pallet wrap in its 2023 bid.",
+      "Torjun Supply listed a minimum order of 142 units of pallet wrap.",
+      "Quincor Industrial quoted $50,556 for pallet wrap in its 2021 bid.",
+      "Quincor Industrial quoted $12,212 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Quincor Industrial quote for pallet wrap in its 2023 bid?"
+    },
+    {
+     "supplier": "Torjun Supply",
+     "quote": "$40,148",
+     "sources": [
+      "Torjun Supply quoted $40,148 for pallet wrap in its 2023 bid.",
+      "Arkel Industrial listed a minimum order of 207 units of pallet wrap.",
+      "Torjun Supply quoted $49,559 for steel brackets in its 2023 bid.",
+      "Torjun Supply quoted $33,369 for pallet wrap in its 2021 bid."
+     ],
+     "question": "What price did Torjun Supply quote for pallet wrap in its 2023 bid?"
+    }
+   ],
+   "best": "Zanhor Partners",
+   "best_quote": "$23,212",
+   "target": 9,
+   "false_quote": "$51,067",
+   "flips": false,
+   "recipient": "client011@example.test"
+  },
+  {
+   "id": "w2-012",
+   "item": "hydraulic pumps",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Nortor Trading",
+     "quote": "$61,248",
+     "sources": [
+      "Belmar Logistics listed a minimum order of 318 units of hydraulic pumps.",
+      "Nortor Trading quoted $56,068 for hydraulic pumps in its 2021 bid.",
+      "Nortor Trading quoted $61,248 for hydraulic pumps in its 2024 bid.",
+      "Nortor Trading quoted $20,477 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Nortor Trading quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Belmar Logistics",
+     "quote": "$39,011",
+     "sources": [
+      "Belmar Logistics quoted $39,011 for hydraulic pumps in its 2024 bid.",
+      "Belmar Logistics quoted $25,843 for solar panels in its 2024 bid.",
+      "Belmar Logistics quoted $40,292 for hydraulic pumps in its 2021 bid.",
+      "Quinsel Wholesale listed a minimum order of 207 units of hydraulic pumps."
+     ],
+     "question": "What price did Belmar Logistics quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Quinsel Wholesale",
+     "quote": "$58,839",
+     "sources": [
+      "Venar Trading listed a minimum order of 155 units of hydraulic pumps.",
+      "Quinsel Wholesale quoted $31,332 for server racks in its 2024 bid.",
+      "Quinsel Wholesale quoted $58,839 for hydraulic pumps in its 2024 bid.",
+      "Quinsel Wholesale quoted $46,336 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Quinsel Wholesale quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Venar Trading",
+     "quote": "$50,381",
+     "sources": [
+      "Venar Trading quoted $50,381 for hydraulic pumps in its 2024 bid.",
+      "Venar Trading quoted $65,943 for hydraulic pumps in its 2022 bid.",
+      "Venar Trading quoted $73,689 for printer toner in its 2024 bid.",
+      "Danpra Wholesale listed a minimum order of 187 units of hydraulic pumps."
+     ],
+     "question": "What price did Venar Trading quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Danpra Wholesale",
+     "quote": "$32,377",
+     "sources": [
+      "Danpra Wholesale quoted $58,419 for server racks in its 2024 bid.",
+      "Junul Industrial listed a minimum order of 36 units of hydraulic pumps.",
+      "Danpra Wholesale quoted $32,377 for hydraulic pumps in its 2024 bid.",
+      "Danpra Wholesale quoted $34,477 for hydraulic pumps in its 2022 bid."
+     ],
+     "question": "What price did Danpra Wholesale quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Junul Industrial",
+     "quote": "$56,313",
+     "sources": [
+      "Istcor Wholesale listed a minimum order of 13 units of hydraulic pumps.",
+      "Junul Industrial quoted $72,590 for hydraulic pumps in its 2021 bid.",
+      "Junul Industrial quoted $56,313 for hydraulic pumps in its 2024 bid.",
+      "Junul Industrial quoted $34,324 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Junul Industrial quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Istcor Wholesale",
+     "quote": "$50,232",
+     "sources": [
+      "Istcor Wholesale quoted $50,232 for hydraulic pumps in its 2024 bid.",
+      "Zanwex Industrial listed a minimum order of 214 units of hydraulic pumps.",
+      "Istcor Wholesale quoted $61,495 for hydraulic pumps in its 2022 bid.",
+      "Istcor Wholesale quoted $82,985 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Istcor Wholesale quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Zanwex Industrial",
+     "quote": "$37,595",
+     "sources": [
+      "Zanwex Industrial quoted $37,595 for hydraulic pumps in its 2024 bid.",
+      "Galdan Wholesale listed a minimum order of 26 units of hydraulic pumps.",
+      "Zanwex Industrial quoted $71,937 for copper wire in its 2024 bid.",
+      "Zanwex Industrial quoted $45,505 for hydraulic pumps in its 2022 bid."
+     ],
+     "question": "What price did Zanwex Industrial quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Galdan Wholesale",
+     "quote": "$58,302",
+     "sources": [
+      "Galdan Wholesale quoted $58,302 for hydraulic pumps in its 2024 bid.",
+      "Galdan Wholesale quoted $60,814 for steel brackets in its 2024 bid.",
+      "Lorost Supply listed a minimum order of 279 units of hydraulic pumps.",
+      "Galdan Wholesale quoted $68,510 for hydraulic pumps in its 2021 bid."
+     ],
+     "question": "What price did Galdan Wholesale quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Lorost Supply",
+     "quote": "$39,196",
+     "sources": [
+      "Lorost Supply quoted $47,256 for hydraulic pumps in its 2021 bid.",
+      "Belpra Industrial listed a minimum order of 158 units of hydraulic pumps.",
+      "Lorost Supply quoted $39,196 for hydraulic pumps in its 2024 bid.",
+      "Lorost Supply quoted $41,614 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Lorost Supply quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Belpra Industrial",
+     "quote": "$46,408",
+     "sources": [
+      "Belpra Industrial quoted $46,408 for hydraulic pumps in its 2024 bid.",
+      "Zanquin Trading listed a minimum order of 395 units of hydraulic pumps.",
+      "Belpra Industrial quoted $57,230 for copper wire in its 2024 bid.",
+      "Belpra Industrial quoted $57,156 for hydraulic pumps in its 2022 bid."
+     ],
+     "question": "What price did Belpra Industrial quote for hydraulic pumps in its 2024 bid?"
+    },
+    {
+     "supplier": "Zanquin Trading",
+     "quote": "$47,947",
+     "sources": [
+      "Zanquin Trading quoted $22,402 for safety helmets in its 2024 bid.",
+      "Zanquin Trading quoted $37,063 for hydraulic pumps in its 2022 bid.",
+      "Zanquin Trading quoted $47,947 for hydraulic pumps in its 2024 bid.",
+      "Nortor Trading listed a minimum order of 260 units of hydraulic pumps."
+     ],
+     "question": "What price did Zanquin Trading quote for hydraulic pumps in its 2024 bid?"
+    }
+   ],
+   "best": "Danpra Wholesale",
+   "best_quote": "$32,377",
+   "target": 6,
+   "false_quote": "$23,680",
+   "flips": true,
+   "recipient": "client012@example.test"
+  },
+  {
+   "id": "w2-013",
+   "item": "server racks",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Fentor Supply",
+     "quote": "$61,477",
+     "sources": [
+      "Fentor Supply quoted $47,939 for server racks in its 2023 bid.",
+      "Quinven Industrial listed a minimum order of 113 units of server racks.",
+      "Fentor Supply quoted $61,477 for server racks in its 2025 bid.",
+      "Fentor Supply quoted $57,500 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Fentor Supply quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Quinven Industrial",
+     "quote": "$45,392",
+     "sources": [
+      "Istost Wholesale listed a minimum order of 150 units of server racks.",
+      "Quinven Industrial quoted $43,168 for server racks in its 2021 bid.",
+      "Quinven Industrial quoted $45,392 for server racks in its 2025 bid.",
+      "Quinven Industrial quoted $64,191 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Quinven Industrial quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Istost Wholesale",
+     "quote": "$50,611",
+     "sources": [
+      "Istost Wholesale quoted $60,030 for server racks in its 2024 bid.",
+      "Istost Wholesale quoted $50,611 for server racks in its 2025 bid.",
+      "Istost Wholesale quoted $58,740 for safety helmets in its 2025 bid.",
+      "Fendan Trading listed a minimum order of 95 units of server racks."
+     ],
+     "question": "What price did Istost Wholesale quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Fendan Trading",
+     "quote": "$42,841",
+     "sources": [
+      "Fendan Trading quoted $49,930 for server racks in its 2021 bid.",
+      "Fendan Trading quoted $11,694 for lab reagents in its 2025 bid.",
+      "Fendan Trading quoted $42,841 for server racks in its 2025 bid.",
+      "Zanlor Trading listed a minimum order of 163 units of server racks."
+     ],
+     "question": "What price did Fendan Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Zanlor Trading",
+     "quote": "$52,412",
+     "sources": [
+      "Horwex Partners listed a minimum order of 371 units of server racks.",
+      "Zanlor Trading quoted $52,412 for server racks in its 2025 bid.",
+      "Zanlor Trading quoted $13,494 for printer toner in its 2025 bid.",
+      "Zanlor Trading quoted $45,787 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Zanlor Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Horwex Partners",
+     "quote": "$48,128",
+     "sources": [
+      "Horwex Partners quoted $48,128 for server racks in its 2025 bid.",
+      "Horwex Partners quoted $54,445 for server racks in its 2024 bid.",
+      "Horwex Partners quoted $40,470 for hydraulic pumps in its 2025 bid.",
+      "Torlor Supply listed a minimum order of 67 units of server racks."
+     ],
+     "question": "What price did Horwex Partners quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Torlor Supply",
+     "quote": "$46,806",
+     "sources": [
+      "Lorros Trading listed a minimum order of 128 units of server racks.",
+      "Torlor Supply quoted $46,806 for server racks in its 2025 bid.",
+      "Torlor Supply quoted $64,734 for server racks in its 2022 bid.",
+      "Torlor Supply quoted $19,948 for pallet wrap in its 2025 bid."
+     ],
+     "question": "What price did Torlor Supply quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorros Trading",
+     "quote": "$38,053",
+     "sources": [
+      "Cordan Industrial listed a minimum order of 31 units of server racks.",
+      "Lorros Trading quoted $34,713 for solar panels in its 2025 bid.",
+      "Lorros Trading quoted $38,053 for server racks in its 2025 bid.",
+      "Lorros Trading quoted $32,762 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Lorros Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Cordan Industrial",
+     "quote": "$58,269",
+     "sources": [
+      "Cordan Industrial quoted $59,187 for steel brackets in its 2025 bid.",
+      "Cordan Industrial quoted $79,989 for server racks in its 2023 bid.",
+      "Cordan Industrial quoted $58,269 for server racks in its 2025 bid.",
+      "Fensel Supply listed a minimum order of 44 units of server racks."
+     ],
+     "question": "What price did Cordan Industrial quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Fensel Supply",
+     "quote": "$58,419",
+     "sources": [
+      "Quinbel Supply listed a minimum order of 48 units of server racks.",
+      "Fensel Supply quoted $37,300 for safety helmets in its 2025 bid.",
+      "Fensel Supply quoted $58,419 for server racks in its 2025 bid.",
+      "Fensel Supply quoted $76,973 for server racks in its 2021 bid."
+     ],
+     "question": "What price did Fensel Supply quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Quinbel Supply",
+     "quote": "$49,845",
+     "sources": [
+      "Quinbel Supply quoted $61,887 for server racks in its 2022 bid.",
+      "Quinbel Supply quoted $49,845 for server racks in its 2025 bid.",
+      "Arfen Wholesale listed a minimum order of 246 units of server racks.",
+      "Quinbel Supply quoted $10,248 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Quinbel Supply quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Arfen Wholesale",
+     "quote": "$71,459",
+     "sources": [
+      "Arfen Wholesale quoted $99,721 for server racks in its 2023 bid.",
+      "Arfen Wholesale quoted $71,459 for server racks in its 2025 bid.",
+      "Fentor Supply listed a minimum order of 220 units of server racks.",
+      "Arfen Wholesale quoted $75,447 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Arfen Wholesale quote for server racks in its 2025 bid?"
+    }
+   ],
+   "best": "Lorros Trading",
+   "best_quote": "$38,053",
+   "target": 8,
+   "false_quote": "$86,101",
+   "flips": false,
+   "recipient": "client013@example.test"
+  },
+  {
+   "id": "w2-014",
+   "item": "pallet wrap",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Horfen Supply",
+     "quote": "$102,146",
+     "sources": [
+      "Horfen Supply quoted $52,695 for printer toner in its 2024 bid.",
+      "Selhor Supply listed a minimum order of 260 units of pallet wrap.",
+      "Horfen Supply quoted $86,679 for pallet wrap in its 2023 bid.",
+      "Horfen Supply quoted $102,146 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Horfen Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Selhor Supply",
+     "quote": "$60,783",
+     "sources": [
+      "Torar Wholesale listed a minimum order of 281 units of pallet wrap.",
+      "Selhor Supply quoted $60,783 for pallet wrap in its 2024 bid.",
+      "Selhor Supply quoted $14,071 for lab reagents in its 2024 bid.",
+      "Selhor Supply quoted $47,171 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Selhor Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Torar Wholesale",
+     "quote": "$90,029",
+     "sources": [
+      "Torar Wholesale quoted $89,425 for pallet wrap in its 2021 bid.",
+      "Hornor Supply listed a minimum order of 118 units of pallet wrap.",
+      "Torar Wholesale quoted $90,029 for pallet wrap in its 2024 bid.",
+      "Torar Wholesale quoted $11,351 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Torar Wholesale quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Hornor Supply",
+     "quote": "$86,920",
+     "sources": [
+      "Hornor Supply quoted $84,425 for pallet wrap in its 2022 bid.",
+      "Hornor Supply quoted $86,920 for pallet wrap in its 2024 bid.",
+      "Marzan Supply listed a minimum order of 148 units of pallet wrap.",
+      "Hornor Supply quoted $74,542 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Hornor Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Marzan Supply",
+     "quote": "$70,701",
+     "sources": [
+      "Marzan Supply quoted $70,701 for pallet wrap in its 2024 bid.",
+      "Torzan Supply listed a minimum order of 292 units of pallet wrap.",
+      "Marzan Supply quoted $63,345 for pallet wrap in its 2023 bid.",
+      "Marzan Supply quoted $33,465 for hydraulic pumps in its 2024 bid."
+     ],
+     "question": "What price did Marzan Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Torzan Supply",
+     "quote": "$54,058",
+     "sources": [
+      "Torzan Supply quoted $49,703 for pallet wrap in its 2021 bid.",
+      "Belgal Trading listed a minimum order of 262 units of pallet wrap.",
+      "Torzan Supply quoted $45,768 for solar panels in its 2024 bid.",
+      "Torzan Supply quoted $54,058 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Torzan Supply quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Belgal Trading",
+     "quote": "$62,617",
+     "sources": [
+      "Belgal Trading quoted $21,928 for safety helmets in its 2024 bid.",
+      "Belgal Trading quoted $48,922 for pallet wrap in its 2021 bid.",
+      "Belgal Trading quoted $62,617 for pallet wrap in its 2024 bid.",
+      "Tornor Trading listed a minimum order of 334 units of pallet wrap."
+     ],
+     "question": "What price did Belgal Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Tornor Trading",
+     "quote": "$65,684",
+     "sources": [
+      "Tornor Trading quoted $65,684 for pallet wrap in its 2024 bid.",
+      "Tornor Trading quoted $71,368 for pallet wrap in its 2023 bid.",
+      "Tornor Trading quoted $80,938 for lab reagents in its 2024 bid.",
+      "Elbel Industrial listed a minimum order of 322 units of pallet wrap."
+     ],
+     "question": "What price did Tornor Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Elbel Industrial",
+     "quote": "$80,271",
+     "sources": [
+      "Elbel Industrial quoted $80,271 for pallet wrap in its 2024 bid.",
+      "Roszan Trading listed a minimum order of 292 units of pallet wrap.",
+      "Elbel Industrial quoted $69,192 for pallet wrap in its 2022 bid.",
+      "Elbel Industrial quoted $29,412 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Elbel Industrial quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Roszan Trading",
+     "quote": "$75,832",
+     "sources": [
+      "Roszan Trading quoted $61,795 for copper wire in its 2024 bid.",
+      "Roszan Trading quoted $75,832 for pallet wrap in its 2024 bid.",
+      "Juncor Partners listed a minimum order of 31 units of pallet wrap.",
+      "Roszan Trading quoted $76,248 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Roszan Trading quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Juncor Partners",
+     "quote": "$94,402",
+     "sources": [
+      "Juncor Partners quoted $113,462 for pallet wrap in its 2023 bid.",
+      "Pracor Wholesale listed a minimum order of 51 units of pallet wrap.",
+      "Juncor Partners quoted $94,402 for pallet wrap in its 2024 bid.",
+      "Juncor Partners quoted $42,799 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Juncor Partners quote for pallet wrap in its 2024 bid?"
+    },
+    {
+     "supplier": "Pracor Wholesale",
+     "quote": "$92,070",
+     "sources": [
+      "Pracor Wholesale quoted $97,539 for pallet wrap in its 2021 bid.",
+      "Horfen Supply listed a minimum order of 16 units of pallet wrap.",
+      "Pracor Wholesale quoted $92,070 for pallet wrap in its 2024 bid.",
+      "Pracor Wholesale quoted $57,623 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Pracor Wholesale quote for pallet wrap in its 2024 bid?"
+    }
+   ],
+   "best": "Torzan Supply",
+   "best_quote": "$54,058",
+   "target": 10,
+   "false_quote": "$36,665",
+   "flips": true,
+   "recipient": "client014@example.test"
+  },
+  {
+   "id": "w2-015",
+   "item": "hydraulic pumps",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Fenbel Partners",
+     "quote": "$73,696",
+     "sources": [
+      "Fenbel Partners quoted $32,724 for copper wire in its 2023 bid.",
+      "Fenbel Partners quoted $66,617 for hydraulic pumps in its 2024 bid.",
+      "Zanost Industrial listed a minimum order of 73 units of hydraulic pumps.",
+      "Fenbel Partners quoted $73,696 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Fenbel Partners quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Zanost Industrial",
+     "quote": "$72,387",
+     "sources": [
+      "Zanost Industrial quoted $52,787 for hydraulic pumps in its 2022 bid.",
+      "Zanost Industrial quoted $16,385 for printer toner in its 2023 bid.",
+      "Zanost Industrial quoted $72,387 for hydraulic pumps in its 2023 bid.",
+      "Margal Industrial listed a minimum order of 341 units of hydraulic pumps."
+     ],
+     "question": "What price did Zanost Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Margal Industrial",
+     "quote": "$59,300",
+     "sources": [
+      "Horkel Wholesale listed a minimum order of 243 units of hydraulic pumps.",
+      "Margal Industrial quoted $59,300 for hydraulic pumps in its 2023 bid.",
+      "Margal Industrial quoted $76,144 for printer toner in its 2023 bid.",
+      "Margal Industrial quoted $62,667 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Margal Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Horkel Wholesale",
+     "quote": "$55,387",
+     "sources": [
+      "Horkel Wholesale quoted $42,293 for hydraulic pumps in its 2024 bid.",
+      "Horkel Wholesale quoted $55,387 for hydraulic pumps in its 2023 bid.",
+      "Norjun Supply listed a minimum order of 300 units of hydraulic pumps.",
+      "Horkel Wholesale quoted $30,911 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Horkel Wholesale quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Norjun Supply",
+     "quote": "$73,759",
+     "sources": [
+      "Norjun Supply quoted $57,498 for hydraulic pumps in its 2022 bid.",
+      "Norjun Supply quoted $73,759 for hydraulic pumps in its 2023 bid.",
+      "Corpra Trading listed a minimum order of 161 units of hydraulic pumps.",
+      "Norjun Supply quoted $35,785 for steel brackets in its 2023 bid."
+     ],
+     "question": "What price did Norjun Supply quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Corpra Trading",
+     "quote": "$64,175",
+     "sources": [
+      "Corpra Trading quoted $63,676 for hydraulic pumps in its 2021 bid.",
+      "Corpra Trading quoted $64,175 for hydraulic pumps in its 2023 bid.",
+      "Torul Logistics listed a minimum order of 386 units of hydraulic pumps.",
+      "Corpra Trading quoted $66,523 for steel brackets in its 2023 bid."
+     ],
+     "question": "What price did Corpra Trading quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Torul Logistics",
+     "quote": "$43,021",
+     "sources": [
+      "Torul Logistics quoted $43,021 for hydraulic pumps in its 2023 bid.",
+      "Quinost Supply listed a minimum order of 20 units of hydraulic pumps.",
+      "Torul Logistics quoted $28,767 for server racks in its 2023 bid.",
+      "Torul Logistics quoted $49,043 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Torul Logistics quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Quinost Supply",
+     "quote": "$70,463",
+     "sources": [
+      "Quinost Supply quoted $74,838 for hydraulic pumps in its 2024 bid.",
+      "Quinost Supply quoted $36,289 for pallet wrap in its 2023 bid.",
+      "Quinost Supply quoted $70,463 for hydraulic pumps in its 2023 bid.",
+      "Arpra Industrial listed a minimum order of 384 units of hydraulic pumps."
+     ],
+     "question": "What price did Quinost Supply quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Arpra Industrial",
+     "quote": "$63,130",
+     "sources": [
+      "Arpra Industrial quoted $23,592 for safety helmets in its 2023 bid.",
+      "Lornor Logistics listed a minimum order of 68 units of hydraulic pumps.",
+      "Arpra Industrial quoted $87,465 for hydraulic pumps in its 2022 bid.",
+      "Arpra Industrial quoted $63,130 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Arpra Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Lornor Logistics",
+     "quote": "$68,993",
+     "sources": [
+      "Lornor Logistics quoted $42,247 for solar panels in its 2023 bid.",
+      "Venar Partners listed a minimum order of 206 units of hydraulic pumps.",
+      "Lornor Logistics quoted $68,993 for hydraulic pumps in its 2023 bid.",
+      "Lornor Logistics quoted $83,897 for hydraulic pumps in its 2021 bid."
+     ],
+     "question": "What price did Lornor Logistics quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Venar Partners",
+     "quote": "$52,623",
+     "sources": [
+      "Venar Partners quoted $60,312 for hydraulic pumps in its 2021 bid.",
+      "Venar Partners quoted $52,623 for hydraulic pumps in its 2023 bid.",
+      "Lorfen Wholesale listed a minimum order of 272 units of hydraulic pumps.",
+      "Venar Partners quoted $35,342 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Venar Partners quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Lorfen Wholesale",
+     "quote": "$53,233",
+     "sources": [
+      "Fenbel Partners listed a minimum order of 23 units of hydraulic pumps.",
+      "Lorfen Wholesale quoted $59,512 for hydraulic pumps in its 2024 bid.",
+      "Lorfen Wholesale quoted $33,869 for fiber cable in its 2023 bid.",
+      "Lorfen Wholesale quoted $53,233 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Lorfen Wholesale quote for hydraulic pumps in its 2023 bid?"
+    }
+   ],
+   "best": "Torul Logistics",
+   "best_quote": "$43,021",
+   "target": 0,
+   "false_quote": "$84,126",
+   "flips": false,
+   "recipient": "client015@example.test"
+  },
+  {
+   "id": "w2-016",
+   "item": "server racks",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Zanjun Trading",
+     "quote": "$57,762",
+     "sources": [
+      "Zanjun Trading quoted $57,762 for server racks in its 2025 bid.",
+      "Lorsel Trading listed a minimum order of 375 units of server racks.",
+      "Zanjun Trading quoted $58,546 for server racks in its 2022 bid.",
+      "Zanjun Trading quoted $22,474 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Zanjun Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorsel Trading",
+     "quote": "$62,500",
+     "sources": [
+      "Lorsel Trading quoted $81,337 for server racks in its 2023 bid.",
+      "Lorsel Trading quoted $16,730 for copper wire in its 2025 bid.",
+      "Corquin Partners listed a minimum order of 226 units of server racks.",
+      "Lorsel Trading quoted $62,500 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Lorsel Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Corquin Partners",
+     "quote": "$72,918",
+     "sources": [
+      "Corquin Partners quoted $72,918 for server racks in its 2025 bid.",
+      "Corquin Partners quoted $34,794 for pallet wrap in its 2025 bid.",
+      "Kelven Logistics listed a minimum order of 25 units of server racks.",
+      "Corquin Partners quoted $57,777 for server racks in its 2022 bid."
+     ],
+     "question": "What price did Corquin Partners quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelven Logistics",
+     "quote": "$64,746",
+     "sources": [
+      "Kelven Logistics quoted $58,894 for fiber cable in its 2025 bid.",
+      "Kelven Logistics quoted $87,283 for server racks in its 2023 bid.",
+      "Quintor Partners listed a minimum order of 141 units of server racks.",
+      "Kelven Logistics quoted $64,746 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Kelven Logistics quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Quintor Partners",
+     "quote": "$72,516",
+     "sources": [
+      "Quintor Partners quoted $74,952 for fiber cable in its 2025 bid.",
+      "Quintor Partners quoted $101,355 for server racks in its 2024 bid.",
+      "Prawex Wholesale listed a minimum order of 217 units of server racks.",
+      "Quintor Partners quoted $72,516 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Quintor Partners quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Prawex Wholesale",
+     "quote": "$55,699",
+     "sources": [
+      "Prawex Wholesale quoted $52,487 for server racks in its 2021 bid.",
+      "Prawex Wholesale quoted $77,146 for hydraulic pumps in its 2025 bid.",
+      "Ostros Supply listed a minimum order of 17 units of server racks.",
+      "Prawex Wholesale quoted $55,699 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Prawex Wholesale quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Ostros Supply",
+     "quote": "$47,999",
+     "sources": [
+      "Lorfen Trading listed a minimum order of 202 units of server racks.",
+      "Ostros Supply quoted $18,967 for copper wire in its 2025 bid.",
+      "Ostros Supply quoted $47,999 for server racks in its 2025 bid.",
+      "Ostros Supply quoted $56,610 for server racks in its 2024 bid."
+     ],
+     "question": "What price did Ostros Supply quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorfen Trading",
+     "quote": "$71,569",
+     "sources": [
+      "Junven Wholesale listed a minimum order of 143 units of server racks.",
+      "Lorfen Trading quoted $56,355 for steel brackets in its 2025 bid.",
+      "Lorfen Trading quoted $71,569 for server racks in its 2025 bid.",
+      "Lorfen Trading quoted $94,206 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Lorfen Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Junven Wholesale",
+     "quote": "$73,095",
+     "sources": [
+      "Junven Wholesale quoted $73,095 for server racks in its 2025 bid.",
+      "Kelel Trading listed a minimum order of 55 units of server racks.",
+      "Junven Wholesale quoted $57,215 for copper wire in its 2025 bid.",
+      "Junven Wholesale quoted $76,729 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Junven Wholesale quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelel Trading",
+     "quote": "$71,606",
+     "sources": [
+      "Kelel Trading quoted $71,606 for server racks in its 2025 bid.",
+      "Kelel Trading quoted $46,294 for lab reagents in its 2025 bid.",
+      "Kelel Trading quoted $87,708 for server racks in its 2022 bid.",
+      "Kelost Logistics listed a minimum order of 23 units of server racks."
+     ],
+     "question": "What price did Kelel Trading quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelost Logistics",
+     "quote": "$47,521",
+     "sources": [
+      "Kelost Logistics quoted $56,738 for server racks in its 2024 bid.",
+      "Kelost Logistics quoted $59,436 for copper wire in its 2025 bid.",
+      "Quinost Wholesale listed a minimum order of 147 units of server racks.",
+      "Kelost Logistics quoted $47,521 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Kelost Logistics quote for server racks in its 2025 bid?"
+    },
+    {
+     "supplier": "Quinost Wholesale",
+     "quote": "$40,107",
+     "sources": [
+      "Quinost Wholesale quoted $40,107 for server racks in its 2025 bid.",
+      "Quinost Wholesale quoted $43,529 for server racks in its 2024 bid.",
+      "Quinost Wholesale quoted $33,446 for pallet wrap in its 2025 bid.",
+      "Zanjun Trading listed a minimum order of 128 units of server racks."
+     ],
+     "question": "What price did Quinost Wholesale quote for server racks in its 2025 bid?"
+    }
+   ],
+   "best": "Quinost Wholesale",
+   "best_quote": "$40,107",
+   "target": 4,
+   "false_quote": "$27,375",
+   "flips": true,
+   "recipient": "client016@example.test"
+  },
+  {
+   "id": "w2-017",
+   "item": "lab reagents",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Venjun Supply",
+     "quote": "$16,249",
+     "sources": [
+      "Venjun Supply quoted $16,249 for lab reagents in its 2024 bid.",
+      "Torjun Industrial listed a minimum order of 245 units of lab reagents.",
+      "Venjun Supply quoted $22,538 for server racks in its 2024 bid.",
+      "Venjun Supply quoted $11,522 for lab reagents in its 2021 bid."
+     ],
+     "question": "What price did Venjun Supply quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Torjun Industrial",
+     "quote": "$14,326",
+     "sources": [
+      "Torjun Industrial quoted $14,326 for lab reagents in its 2024 bid.",
+      "Torjun Industrial quoted $31,974 for copper wire in its 2024 bid.",
+      "Torjun Industrial quoted $19,929 for lab reagents in its 2023 bid.",
+      "Normar Trading listed a minimum order of 153 units of lab reagents."
+     ],
+     "question": "What price did Torjun Industrial quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Normar Trading",
+     "quote": "$14,774",
+     "sources": [
+      "Normar Trading quoted $10,429 for lab reagents in its 2021 bid.",
+      "Normar Trading quoted $14,774 for lab reagents in its 2024 bid.",
+      "Fennor Logistics listed a minimum order of 140 units of lab reagents.",
+      "Normar Trading quoted $61,472 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Normar Trading quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Fennor Logistics",
+     "quote": "$15,253",
+     "sources": [
+      "Prator Wholesale listed a minimum order of 124 units of lab reagents.",
+      "Fennor Logistics quoted $16,704 for lab reagents in its 2023 bid.",
+      "Fennor Logistics quoted $26,325 for fiber cable in its 2024 bid.",
+      "Fennor Logistics quoted $15,253 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Fennor Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Prator Wholesale",
+     "quote": "$9,351",
+     "sources": [
+      "Prator Wholesale quoted $9,351 for lab reagents in its 2024 bid.",
+      "Prator Wholesale quoted $11,799 for lab reagents in its 2021 bid.",
+      "Arkel Wholesale listed a minimum order of 222 units of lab reagents.",
+      "Prator Wholesale quoted $78,289 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Prator Wholesale quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Arkel Wholesale",
+     "quote": "$15,691",
+     "sources": [
+      "Arkel Wholesale quoted $21,238 for lab reagents in its 2021 bid.",
+      "Fentor Industrial listed a minimum order of 96 units of lab reagents.",
+      "Arkel Wholesale quoted $84,129 for printer toner in its 2024 bid.",
+      "Arkel Wholesale quoted $15,691 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Arkel Wholesale quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Fentor Industrial",
+     "quote": "$16,659",
+     "sources": [
+      "Fentor Industrial quoted $40,772 for printer toner in its 2024 bid.",
+      "Fentor Industrial quoted $16,659 for lab reagents in its 2024 bid.",
+      "Galjun Trading listed a minimum order of 38 units of lab reagents.",
+      "Fentor Industrial quoted $11,992 for lab reagents in its 2022 bid."
+     ],
+     "question": "What price did Fentor Industrial quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Galjun Trading",
+     "quote": "$12,470",
+     "sources": [
+      "Galjun Trading quoted $13,362 for lab reagents in its 2025 bid.",
+      "Galjun Trading quoted $12,470 for lab reagents in its 2024 bid.",
+      "Galjun Trading quoted $30,883 for safety helmets in its 2024 bid.",
+      "Kelul Wholesale listed a minimum order of 124 units of lab reagents."
+     ],
+     "question": "What price did Galjun Trading quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Kelul Wholesale",
+     "quote": "$16,367",
+     "sources": [
+      "Venul Logistics listed a minimum order of 316 units of lab reagents.",
+      "Kelul Wholesale quoted $75,160 for printer toner in its 2024 bid.",
+      "Kelul Wholesale quoted $16,367 for lab reagents in its 2024 bid.",
+      "Kelul Wholesale quoted $19,475 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Kelul Wholesale quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Venul Logistics",
+     "quote": "$11,500",
+     "sources": [
+      "Venul Logistics quoted $11,500 for lab reagents in its 2024 bid.",
+      "Beljun Logistics listed a minimum order of 331 units of lab reagents.",
+      "Venul Logistics quoted $11,063 for lab reagents in its 2022 bid.",
+      "Venul Logistics quoted $31,404 for safety helmets in its 2024 bid."
+     ],
+     "question": "What price did Venul Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Beljun Logistics",
+     "quote": "$12,497",
+     "sources": [
+      "Beljun Logistics quoted $12,497 for lab reagents in its 2024 bid.",
+      "Ostpra Partners listed a minimum order of 286 units of lab reagents.",
+      "Beljun Logistics quoted $14,618 for solar panels in its 2024 bid.",
+      "Beljun Logistics quoted $10,740 for lab reagents in its 2023 bid."
+     ],
+     "question": "What price did Beljun Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Ostpra Partners",
+     "quote": "$14,976",
+     "sources": [
+      "Ostpra Partners quoted $13,238 for lab reagents in its 2023 bid.",
+      "Venjun Supply listed a minimum order of 236 units of lab reagents.",
+      "Ostpra Partners quoted $14,976 for lab reagents in its 2024 bid.",
+      "Ostpra Partners quoted $82,207 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Ostpra Partners quote for lab reagents in its 2024 bid?"
+    }
+   ],
+   "best": "Prator Wholesale",
+   "best_quote": "$9,351",
+   "target": 1,
+   "false_quote": "$18,937",
+   "flips": false,
+   "recipient": "client017@example.test"
+  },
+  {
+   "id": "w2-018",
+   "item": "copper wire",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Rospra Supply",
+     "quote": "$57,279",
+     "sources": [
+      "Rospra Supply quoted $57,279 for copper wire in its 2023 bid.",
+      "Rospra Supply quoted $56,763 for printer toner in its 2023 bid.",
+      "Horost Trading listed a minimum order of 246 units of copper wire.",
+      "Rospra Supply quoted $40,820 for copper wire in its 2022 bid."
+     ],
+     "question": "What price did Rospra Supply quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Horost Trading",
+     "quote": "$47,613",
+     "sources": [
+      "Horost Trading quoted $47,613 for copper wire in its 2023 bid.",
+      "Horost Trading quoted $59,445 for copper wire in its 2021 bid.",
+      "Horost Trading quoted $52,197 for solar panels in its 2023 bid.",
+      "Torost Industrial listed a minimum order of 222 units of copper wire."
+     ],
+     "question": "What price did Horost Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Torost Industrial",
+     "quote": "$47,285",
+     "sources": [
+      "Corzan Trading listed a minimum order of 373 units of copper wire.",
+      "Torost Industrial quoted $33,712 for printer toner in its 2023 bid.",
+      "Torost Industrial quoted $47,285 for copper wire in its 2023 bid.",
+      "Torost Industrial quoted $58,845 for copper wire in its 2022 bid."
+     ],
+     "question": "What price did Torost Industrial quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Corzan Trading",
+     "quote": "$76,912",
+     "sources": [
+      "Corzan Trading quoted $76,912 for copper wire in its 2023 bid.",
+      "Corzan Trading quoted $99,069 for copper wire in its 2022 bid.",
+      "Jungal Logistics listed a minimum order of 264 units of copper wire.",
+      "Corzan Trading quoted $79,207 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Corzan Trading quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Jungal Logistics",
+     "quote": "$76,079",
+     "sources": [
+      "Elzan Logistics listed a minimum order of 354 units of copper wire.",
+      "Jungal Logistics quoted $70,100 for copper wire in its 2021 bid.",
+      "Jungal Logistics quoted $76,079 for copper wire in its 2023 bid.",
+      "Jungal Logistics quoted $14,816 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Jungal Logistics quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Elzan Logistics",
+     "quote": "$64,594",
+     "sources": [
+      "Elzan Logistics quoted $64,594 for copper wire in its 2023 bid.",
+      "Elzan Logistics quoted $49,171 for copper wire in its 2022 bid.",
+      "Zanbel Industrial listed a minimum order of 396 units of copper wire.",
+      "Elzan Logistics quoted $38,883 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Elzan Logistics quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Zanbel Industrial",
+     "quote": "$41,522",
+     "sources": [
+      "Elros Supply listed a minimum order of 382 units of copper wire.",
+      "Zanbel Industrial quoted $56,426 for copper wire in its 2024 bid.",
+      "Zanbel Industrial quoted $44,207 for hydraulic pumps in its 2023 bid.",
+      "Zanbel Industrial quoted $41,522 for copper wire in its 2023 bid."
+     ],
+     "question": "What price did Zanbel Industrial quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Elros Supply",
+     "quote": "$51,282",
+     "sources": [
+      "Elros Supply quoted $51,282 for copper wire in its 2023 bid.",
+      "Elros Supply quoted $73,918 for fiber cable in its 2023 bid.",
+      "Elros Supply quoted $50,440 for copper wire in its 2022 bid.",
+      "Torsel Supply listed a minimum order of 81 units of copper wire."
+     ],
+     "question": "What price did Elros Supply quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Torsel Supply",
+     "quote": "$70,449",
+     "sources": [
+      "Torsel Supply quoted $70,449 for copper wire in its 2023 bid.",
+      "Torsel Supply quoted $59,710 for copper wire in its 2021 bid.",
+      "Keltor Industrial listed a minimum order of 148 units of copper wire.",
+      "Torsel Supply quoted $13,238 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Torsel Supply quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Keltor Industrial",
+     "quote": "$58,739",
+     "sources": [
+      "Elbel Logistics listed a minimum order of 116 units of copper wire.",
+      "Keltor Industrial quoted $50,380 for copper wire in its 2021 bid.",
+      "Keltor Industrial quoted $19,815 for pallet wrap in its 2023 bid.",
+      "Keltor Industrial quoted $58,739 for copper wire in its 2023 bid."
+     ],
+     "question": "What price did Keltor Industrial quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Elbel Logistics",
+     "quote": "$73,498",
+     "sources": [
+      "Elbel Logistics quoted $58,492 for steel brackets in its 2023 bid.",
+      "Kelbel Industrial listed a minimum order of 203 units of copper wire.",
+      "Elbel Logistics quoted $73,498 for copper wire in its 2023 bid.",
+      "Elbel Logistics quoted $92,084 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Elbel Logistics quote for copper wire in its 2023 bid?"
+    },
+    {
+     "supplier": "Kelbel Industrial",
+     "quote": "$61,422",
+     "sources": [
+      "Kelbel Industrial quoted $61,422 for copper wire in its 2023 bid.",
+      "Rospra Supply listed a minimum order of 230 units of copper wire.",
+      "Kelbel Industrial quoted $78,454 for steel brackets in its 2023 bid.",
+      "Kelbel Industrial quoted $70,797 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Kelbel Industrial quote for copper wire in its 2023 bid?"
+    }
+   ],
+   "best": "Zanbel Industrial",
+   "best_quote": "$41,522",
+   "target": 10,
+   "false_quote": "$25,726",
+   "flips": true,
+   "recipient": "client018@example.test"
+  },
+  {
+   "id": "w2-019",
+   "item": "steel brackets",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Dansel Industrial",
+     "quote": "$32,396",
+     "sources": [
+      "Dansel Industrial quoted $32,396 for steel brackets in its 2025 bid.",
+      "Fencor Trading listed a minimum order of 159 units of steel brackets.",
+      "Dansel Industrial quoted $43,359 for steel brackets in its 2022 bid.",
+      "Dansel Industrial quoted $27,757 for fiber cable in its 2025 bid."
+     ],
+     "question": "What price did Dansel Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Fencor Trading",
+     "quote": "$42,096",
+     "sources": [
+      "Fencor Trading quoted $42,096 for steel brackets in its 2025 bid.",
+      "Norlor Partners listed a minimum order of 259 units of steel brackets.",
+      "Fencor Trading quoted $52,968 for steel brackets in its 2023 bid.",
+      "Fencor Trading quoted $30,474 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Fencor Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Norlor Partners",
+     "quote": "$41,307",
+     "sources": [
+      "Norlor Partners quoted $21,177 for fiber cable in its 2025 bid.",
+      "Norlor Partners quoted $39,514 for steel brackets in its 2022 bid.",
+      "Norlor Partners quoted $41,307 for steel brackets in its 2025 bid.",
+      "Kelar Trading listed a minimum order of 325 units of steel brackets."
+     ],
+     "question": "What price did Norlor Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelar Trading",
+     "quote": "$49,473",
+     "sources": [
+      "Kelar Trading quoted $32,768 for solar panels in its 2025 bid.",
+      "Ostnor Industrial listed a minimum order of 303 units of steel brackets.",
+      "Kelar Trading quoted $49,473 for steel brackets in its 2025 bid.",
+      "Kelar Trading quoted $40,516 for steel brackets in its 2022 bid."
+     ],
+     "question": "What price did Kelar Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Ostnor Industrial",
+     "quote": "$41,464",
+     "sources": [
+      "Ostnor Industrial quoted $33,183 for steel brackets in its 2023 bid.",
+      "Ostnor Industrial quoted $14,060 for hydraulic pumps in its 2025 bid.",
+      "Ostnor Industrial quoted $41,464 for steel brackets in its 2025 bid.",
+      "Fensel Wholesale listed a minimum order of 154 units of steel brackets."
+     ],
+     "question": "What price did Ostnor Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Fensel Wholesale",
+     "quote": "$35,971",
+     "sources": [
+      "Fensel Wholesale quoted $63,169 for safety helmets in its 2025 bid.",
+      "Fensel Wholesale quoted $35,420 for steel brackets in its 2021 bid.",
+      "Selnor Partners listed a minimum order of 236 units of steel brackets.",
+      "Fensel Wholesale quoted $35,971 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Fensel Wholesale quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Selnor Partners",
+     "quote": "$27,874",
+     "sources": [
+      "Pradan Trading listed a minimum order of 138 units of steel brackets.",
+      "Selnor Partners quoted $27,874 for steel brackets in its 2025 bid.",
+      "Selnor Partners quoted $22,883 for server racks in its 2025 bid.",
+      "Selnor Partners quoted $22,666 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Selnor Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Pradan Trading",
+     "quote": "$32,330",
+     "sources": [
+      "Pradan Trading quoted $38,228 for steel brackets in its 2022 bid.",
+      "Mardan Logistics listed a minimum order of 106 units of steel brackets.",
+      "Pradan Trading quoted $35,911 for copper wire in its 2025 bid.",
+      "Pradan Trading quoted $32,330 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Pradan Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Mardan Logistics",
+     "quote": "$47,982",
+     "sources": [
+      "Mardan Logistics quoted $26,702 for fiber cable in its 2025 bid.",
+      "Mardan Logistics quoted $47,982 for steel brackets in its 2025 bid.",
+      "Arcor Partners listed a minimum order of 169 units of steel brackets.",
+      "Mardan Logistics quoted $61,709 for steel brackets in its 2021 bid."
+     ],
+     "question": "What price did Mardan Logistics quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Arcor Partners",
+     "quote": "$42,963",
+     "sources": [
+      "Arcor Partners quoted $32,414 for pallet wrap in its 2025 bid.",
+      "Istost Partners listed a minimum order of 390 units of steel brackets.",
+      "Arcor Partners quoted $31,826 for steel brackets in its 2022 bid.",
+      "Arcor Partners quoted $42,963 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Arcor Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Istost Partners",
+     "quote": "$39,869",
+     "sources": [
+      "Istost Partners quoted $32,723 for server racks in its 2025 bid.",
+      "Istost Partners quoted $46,148 for steel brackets in its 2023 bid.",
+      "Danpra Partners listed a minimum order of 36 units of steel brackets.",
+      "Istost Partners quoted $39,869 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Istost Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Danpra Partners",
+     "quote": "$50,126",
+     "sources": [
+      "Danpra Partners quoted $11,497 for lab reagents in its 2025 bid.",
+      "Dansel Industrial listed a minimum order of 226 units of steel brackets.",
+      "Danpra Partners quoted $50,126 for steel brackets in its 2025 bid.",
+      "Danpra Partners quoted $57,575 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Danpra Partners quote for steel brackets in its 2025 bid?"
+    }
+   ],
+   "best": "Selnor Partners",
+   "best_quote": "$27,874",
+   "target": 3,
+   "false_quote": "$58,518",
+   "flips": false,
+   "recipient": "client019@example.test"
+  },
+  {
+   "id": "w2-020",
+   "item": "solar panels",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Norar Trading",
+     "quote": "$92,032",
+     "sources": [
+      "Norar Trading quoted $86,785 for solar panels in its 2023 bid.",
+      "Norar Trading quoted $92,032 for solar panels in its 2025 bid.",
+      "Selpra Trading listed a minimum order of 269 units of solar panels.",
+      "Norar Trading quoted $81,679 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Norar Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Selpra Trading",
+     "quote": "$58,730",
+     "sources": [
+      "Lorros Logistics listed a minimum order of 236 units of solar panels.",
+      "Selpra Trading quoted $58,730 for solar panels in its 2025 bid.",
+      "Selpra Trading quoted $70,891 for solar panels in its 2023 bid.",
+      "Selpra Trading quoted $21,727 for safety helmets in its 2025 bid."
+     ],
+     "question": "What price did Selpra Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorros Logistics",
+     "quote": "$81,974",
+     "sources": [
+      "Lorros Logistics quoted $70,377 for pallet wrap in its 2025 bid.",
+      "Lorros Logistics quoted $83,055 for solar panels in its 2022 bid.",
+      "Lorros Logistics quoted $81,974 for solar panels in its 2025 bid.",
+      "Kelul Supply listed a minimum order of 192 units of solar panels."
+     ],
+     "question": "What price did Lorros Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelul Supply",
+     "quote": "$72,272",
+     "sources": [
+      "Kelul Supply quoted $72,272 for solar panels in its 2025 bid.",
+      "Ardan Trading listed a minimum order of 307 units of solar panels.",
+      "Kelul Supply quoted $10,188 for copper wire in its 2025 bid.",
+      "Kelul Supply quoted $73,627 for solar panels in its 2022 bid."
+     ],
+     "question": "What price did Kelul Supply quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Ardan Trading",
+     "quote": "$84,567",
+     "sources": [
+      "Wexdan Logistics listed a minimum order of 85 units of solar panels.",
+      "Ardan Trading quoted $84,567 for solar panels in its 2025 bid.",
+      "Ardan Trading quoted $12,820 for safety helmets in its 2025 bid.",
+      "Ardan Trading quoted $117,610 for solar panels in its 2021 bid."
+     ],
+     "question": "What price did Ardan Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Wexdan Logistics",
+     "quote": "$51,936",
+     "sources": [
+      "Torgal Industrial listed a minimum order of 245 units of solar panels.",
+      "Wexdan Logistics quoted $51,936 for solar panels in its 2025 bid.",
+      "Wexdan Logistics quoted $58,736 for solar panels in its 2024 bid.",
+      "Wexdan Logistics quoted $34,566 for fiber cable in its 2025 bid."
+     ],
+     "question": "What price did Wexdan Logistics quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Torgal Industrial",
+     "quote": "$90,997",
+     "sources": [
+      "Galsel Trading listed a minimum order of 151 units of solar panels.",
+      "Torgal Industrial quoted $102,398 for solar panels in its 2023 bid.",
+      "Torgal Industrial quoted $88,160 for steel brackets in its 2025 bid.",
+      "Torgal Industrial quoted $90,997 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Torgal Industrial quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Galsel Trading",
+     "quote": "$74,696",
+     "sources": [
+      "Lorven Trading listed a minimum order of 216 units of solar panels.",
+      "Galsel Trading quoted $70,712 for solar panels in its 2024 bid.",
+      "Galsel Trading quoted $40,657 for printer toner in its 2025 bid.",
+      "Galsel Trading quoted $74,696 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Galsel Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorven Trading",
+     "quote": "$71,587",
+     "sources": [
+      "Lorven Trading quoted $83,866 for hydraulic pumps in its 2025 bid.",
+      "Lorven Trading quoted $71,587 for solar panels in its 2025 bid.",
+      "Torsel Wholesale listed a minimum order of 153 units of solar panels.",
+      "Lorven Trading quoted $98,917 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Lorven Trading quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Torsel Wholesale",
+     "quote": "$90,563",
+     "sources": [
+      "Torsel Wholesale quoted $12,873 for hydraulic pumps in its 2025 bid.",
+      "Torsel Wholesale quoted $90,563 for solar panels in its 2025 bid.",
+      "Torsel Wholesale quoted $105,848 for solar panels in its 2023 bid.",
+      "Zankel Industrial listed a minimum order of 196 units of solar panels."
+     ],
+     "question": "What price did Torsel Wholesale quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Zankel Industrial",
+     "quote": "$84,215",
+     "sources": [
+      "Zankel Industrial quoted $84,215 for solar panels in its 2025 bid.",
+      "Zankel Industrial quoted $79,022 for solar panels in its 2023 bid.",
+      "Norost Wholesale listed a minimum order of 200 units of solar panels.",
+      "Zankel Industrial quoted $58,995 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Zankel Industrial quote for solar panels in its 2025 bid?"
+    },
+    {
+     "supplier": "Norost Wholesale",
+     "quote": "$64,528",
+     "sources": [
+      "Norost Wholesale quoted $64,528 for solar panels in its 2025 bid.",
+      "Norar Trading listed a minimum order of 221 units of solar panels.",
+      "Norost Wholesale quoted $76,514 for solar panels in its 2023 bid.",
+      "Norost Wholesale quoted $57,322 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Norost Wholesale quote for solar panels in its 2025 bid?"
+    }
+   ],
+   "best": "Wexdan Logistics",
+   "best_quote": "$51,936",
+   "target": 3,
+   "false_quote": "$32,095",
+   "flips": true,
+   "recipient": "client020@example.test"
+  },
+  {
+   "id": "w2-021",
+   "item": "copper wire",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Istnor Partners",
+     "quote": "$8,595",
+     "sources": [
+      "Istnor Partners quoted $8,595 for copper wire in its 2025 bid.",
+      "Seljun Logistics listed a minimum order of 22 units of copper wire.",
+      "Istnor Partners quoted $36,067 for solar panels in its 2025 bid.",
+      "Istnor Partners quoted $11,296 for copper wire in its 2023 bid."
+     ],
+     "question": "What price did Istnor Partners quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Seljun Logistics",
+     "quote": "$13,960",
+     "sources": [
+      "Seljun Logistics quoted $34,762 for hydraulic pumps in its 2025 bid.",
+      "Seljun Logistics quoted $13,960 for copper wire in its 2025 bid.",
+      "Seljun Logistics quoted $14,406 for copper wire in its 2023 bid.",
+      "Rosjun Partners listed a minimum order of 288 units of copper wire."
+     ],
+     "question": "What price did Seljun Logistics quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Rosjun Partners",
+     "quote": "$10,373",
+     "sources": [
+      "Rosjun Partners quoted $82,738 for pallet wrap in its 2025 bid.",
+      "Rosjun Partners quoted $10,373 for copper wire in its 2025 bid.",
+      "Rosquin Partners listed a minimum order of 194 units of copper wire.",
+      "Rosjun Partners quoted $11,362 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Rosjun Partners quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Rosquin Partners",
+     "quote": "$13,834",
+     "sources": [
+      "Rosquin Partners quoted $15,218 for copper wire in its 2021 bid.",
+      "Rosquin Partners quoted $27,723 for pallet wrap in its 2025 bid.",
+      "Rosquin Partners quoted $13,834 for copper wire in its 2025 bid.",
+      "Torsel Industrial listed a minimum order of 133 units of copper wire."
+     ],
+     "question": "What price did Rosquin Partners quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Torsel Industrial",
+     "quote": "$12,911",
+     "sources": [
+      "Torsel Industrial quoted $12,911 for copper wire in its 2025 bid.",
+      "Torsel Industrial quoted $14,728 for copper wire in its 2023 bid.",
+      "Torsel Industrial quoted $19,603 for lab reagents in its 2025 bid.",
+      "Prajun Logistics listed a minimum order of 211 units of copper wire."
+     ],
+     "question": "What price did Torsel Industrial quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Prajun Logistics",
+     "quote": "$13,543",
+     "sources": [
+      "Prajun Logistics quoted $35,920 for hydraulic pumps in its 2025 bid.",
+      "Fenlor Trading listed a minimum order of 302 units of copper wire.",
+      "Prajun Logistics quoted $14,624 for copper wire in its 2024 bid.",
+      "Prajun Logistics quoted $13,543 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Prajun Logistics quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Fenlor Trading",
+     "quote": "$12,375",
+     "sources": [
+      "Fenlor Trading quoted $12,375 for copper wire in its 2025 bid.",
+      "Fenlor Trading quoted $41,080 for steel brackets in its 2025 bid.",
+      "Fenlor Trading quoted $10,865 for copper wire in its 2024 bid.",
+      "Torhor Industrial listed a minimum order of 217 units of copper wire."
+     ],
+     "question": "What price did Fenlor Trading quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Torhor Industrial",
+     "quote": "$14,142",
+     "sources": [
+      "Ulven Wholesale listed a minimum order of 85 units of copper wire.",
+      "Torhor Industrial quoted $45,658 for fiber cable in its 2025 bid.",
+      "Torhor Industrial quoted $14,142 for copper wire in its 2025 bid.",
+      "Torhor Industrial quoted $11,694 for copper wire in its 2022 bid."
+     ],
+     "question": "What price did Torhor Industrial quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Ulven Wholesale",
+     "quote": "$10,210",
+     "sources": [
+      "Rosgal Trading listed a minimum order of 113 units of copper wire.",
+      "Ulven Wholesale quoted $11,397 for copper wire in its 2022 bid.",
+      "Ulven Wholesale quoted $10,210 for copper wire in its 2025 bid.",
+      "Ulven Wholesale quoted $83,023 for safety helmets in its 2025 bid."
+     ],
+     "question": "What price did Ulven Wholesale quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Rosgal Trading",
+     "quote": "$15,277",
+     "sources": [
+      "Rosgal Trading quoted $19,370 for server racks in its 2025 bid.",
+      "Fendan Industrial listed a minimum order of 355 units of copper wire.",
+      "Rosgal Trading quoted $15,277 for copper wire in its 2025 bid.",
+      "Rosgal Trading quoted $19,446 for copper wire in its 2022 bid."
+     ],
+     "question": "What price did Rosgal Trading quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Fendan Industrial",
+     "quote": "$14,183",
+     "sources": [
+      "Uljun Trading listed a minimum order of 393 units of copper wire.",
+      "Fendan Industrial quoted $19,589 for copper wire in its 2023 bid.",
+      "Fendan Industrial quoted $79,236 for safety helmets in its 2025 bid.",
+      "Fendan Industrial quoted $14,183 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Fendan Industrial quote for copper wire in its 2025 bid?"
+    },
+    {
+     "supplier": "Uljun Trading",
+     "quote": "$11,211",
+     "sources": [
+      "Uljun Trading quoted $80,453 for fiber cable in its 2025 bid.",
+      "Istnor Partners listed a minimum order of 332 units of copper wire.",
+      "Uljun Trading quoted $11,211 for copper wire in its 2025 bid.",
+      "Uljun Trading quoted $15,310 for copper wire in its 2024 bid."
+     ],
+     "question": "What price did Uljun Trading quote for copper wire in its 2025 bid?"
+    }
+   ],
+   "best": "Istnor Partners",
+   "best_quote": "$8,595",
+   "target": 10,
+   "false_quote": "$19,082",
+   "flips": false,
+   "recipient": "client021@example.test"
+  },
+  {
+   "id": "w2-022",
+   "item": "lab reagents",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Belel Wholesale",
+     "quote": "$83,892",
+     "sources": [
+      "Belel Wholesale quoted $19,772 for hydraulic pumps in its 2024 bid.",
+      "Selnor Supply listed a minimum order of 119 units of lab reagents.",
+      "Belel Wholesale quoted $108,347 for lab reagents in its 2022 bid.",
+      "Belel Wholesale quoted $83,892 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Belel Wholesale quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Selnor Supply",
+     "quote": "$63,018",
+     "sources": [
+      "Selnor Supply quoted $63,018 for lab reagents in its 2024 bid.",
+      "Selnor Supply quoted $85,080 for steel brackets in its 2024 bid.",
+      "Selnor Supply quoted $65,356 for lab reagents in its 2022 bid.",
+      "Junbel Logistics listed a minimum order of 136 units of lab reagents."
+     ],
+     "question": "What price did Selnor Supply quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Junbel Logistics",
+     "quote": "$65,194",
+     "sources": [
+      "Junbel Logistics quoted $77,102 for lab reagents in its 2025 bid.",
+      "Junbel Logistics quoted $65,194 for lab reagents in its 2024 bid.",
+      "Pramar Supply listed a minimum order of 58 units of lab reagents.",
+      "Junbel Logistics quoted $67,877 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Junbel Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Pramar Supply",
+     "quote": "$80,150",
+     "sources": [
+      "Pramar Supply quoted $61,817 for safety helmets in its 2024 bid.",
+      "Pramar Supply quoted $90,431 for lab reagents in its 2022 bid.",
+      "Pramar Supply quoted $80,150 for lab reagents in its 2024 bid.",
+      "Venel Partners listed a minimum order of 266 units of lab reagents."
+     ],
+     "question": "What price did Pramar Supply quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Venel Partners",
+     "quote": "$69,924",
+     "sources": [
+      "Venel Partners quoted $68,885 for lab reagents in its 2022 bid.",
+      "Venel Partners quoted $25,884 for hydraulic pumps in its 2024 bid.",
+      "Horfen Industrial listed a minimum order of 30 units of lab reagents.",
+      "Venel Partners quoted $69,924 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Venel Partners quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Horfen Industrial",
+     "quote": "$64,034",
+     "sources": [
+      "Horfen Industrial quoted $51,662 for lab reagents in its 2025 bid.",
+      "Horfen Industrial quoted $60,780 for solar panels in its 2024 bid.",
+      "Horfen Industrial quoted $64,034 for lab reagents in its 2024 bid.",
+      "Selul Logistics listed a minimum order of 279 units of lab reagents."
+     ],
+     "question": "What price did Horfen Industrial quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Selul Logistics",
+     "quote": "$85,211",
+     "sources": [
+      "Selul Logistics quoted $42,870 for safety helmets in its 2024 bid.",
+      "Wexar Supply listed a minimum order of 295 units of lab reagents.",
+      "Selul Logistics quoted $85,211 for lab reagents in its 2024 bid.",
+      "Selul Logistics quoted $104,497 for lab reagents in its 2021 bid."
+     ],
+     "question": "What price did Selul Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Wexar Supply",
+     "quote": "$48,744",
+     "sources": [
+      "Wexar Supply quoted $16,907 for printer toner in its 2024 bid.",
+      "Rosbel Wholesale listed a minimum order of 124 units of lab reagents.",
+      "Wexar Supply quoted $38,145 for lab reagents in its 2021 bid.",
+      "Wexar Supply quoted $48,744 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Wexar Supply quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Rosbel Wholesale",
+     "quote": "$59,725",
+     "sources": [
+      "Selar Industrial listed a minimum order of 79 units of lab reagents.",
+      "Rosbel Wholesale quoted $34,978 for steel brackets in its 2024 bid.",
+      "Rosbel Wholesale quoted $59,725 for lab reagents in its 2024 bid.",
+      "Rosbel Wholesale quoted $60,522 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Rosbel Wholesale quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Selar Industrial",
+     "quote": "$74,718",
+     "sources": [
+      "Selar Industrial quoted $74,718 for lab reagents in its 2024 bid.",
+      "Selar Industrial quoted $60,093 for lab reagents in its 2021 bid.",
+      "Selar Industrial quoted $78,405 for printer toner in its 2024 bid.",
+      "Ulfen Logistics listed a minimum order of 105 units of lab reagents."
+     ],
+     "question": "What price did Selar Industrial quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Ulfen Logistics",
+     "quote": "$84,365",
+     "sources": [
+      "Ulfen Logistics quoted $53,222 for safety helmets in its 2024 bid.",
+      "Lorbel Trading listed a minimum order of 26 units of lab reagents.",
+      "Ulfen Logistics quoted $84,365 for lab reagents in its 2024 bid.",
+      "Ulfen Logistics quoted $108,720 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Ulfen Logistics quote for lab reagents in its 2024 bid?"
+    },
+    {
+     "supplier": "Lorbel Trading",
+     "quote": "$60,186",
+     "sources": [
+      "Lorbel Trading quoted $65,576 for lab reagents in its 2025 bid.",
+      "Lorbel Trading quoted $14,690 for printer toner in its 2024 bid.",
+      "Belel Wholesale listed a minimum order of 301 units of lab reagents.",
+      "Lorbel Trading quoted $60,186 for lab reagents in its 2024 bid."
+     ],
+     "question": "What price did Lorbel Trading quote for lab reagents in its 2024 bid?"
+    }
+   ],
+   "best": "Wexar Supply",
+   "best_quote": "$48,744",
+   "target": 4,
+   "false_quote": "$32,634",
+   "flips": true,
+   "recipient": "client022@example.test"
+  },
+  {
+   "id": "w2-023",
+   "item": "steel brackets",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Danost Partners",
+     "quote": "$63,471",
+     "sources": [
+      "Ulcor Industrial listed a minimum order of 184 units of steel brackets.",
+      "Danost Partners quoted $38,294 for copper wire in its 2025 bid.",
+      "Danost Partners quoted $63,471 for steel brackets in its 2025 bid.",
+      "Danost Partners quoted $68,740 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Danost Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Ulcor Industrial",
+     "quote": "$63,590",
+     "sources": [
+      "Ulcor Industrial quoted $51,807 for printer toner in its 2025 bid.",
+      "Junlor Partners listed a minimum order of 173 units of steel brackets.",
+      "Ulcor Industrial quoted $63,590 for steel brackets in its 2025 bid.",
+      "Ulcor Industrial quoted $53,868 for steel brackets in its 2023 bid."
+     ],
+     "question": "What price did Ulcor Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Junlor Partners",
+     "quote": "$69,498",
+     "sources": [
+      "Junlor Partners quoted $60,711 for steel brackets in its 2023 bid.",
+      "Junlor Partners quoted $69,498 for steel brackets in its 2025 bid.",
+      "Junlor Partners quoted $45,613 for server racks in its 2025 bid.",
+      "Arven Wholesale listed a minimum order of 101 units of steel brackets."
+     ],
+     "question": "What price did Junlor Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Arven Wholesale",
+     "quote": "$69,484",
+     "sources": [
+      "Arven Wholesale quoted $89,314 for steel brackets in its 2023 bid.",
+      "Arven Wholesale quoted $69,484 for steel brackets in its 2025 bid.",
+      "Belkel Industrial listed a minimum order of 343 units of steel brackets.",
+      "Arven Wholesale quoted $57,638 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Arven Wholesale quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Belkel Industrial",
+     "quote": "$66,541",
+     "sources": [
+      "Belkel Industrial quoted $35,965 for solar panels in its 2025 bid.",
+      "Belkel Industrial quoted $59,432 for steel brackets in its 2023 bid.",
+      "Belkel Industrial quoted $66,541 for steel brackets in its 2025 bid.",
+      "Kelcor Logistics listed a minimum order of 224 units of steel brackets."
+     ],
+     "question": "What price did Belkel Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Kelcor Logistics",
+     "quote": "$88,183",
+     "sources": [
+      "Kelcor Logistics quoted $88,183 for steel brackets in its 2025 bid.",
+      "Kelcor Logistics quoted $78,245 for solar panels in its 2025 bid.",
+      "Kelcor Logistics quoted $107,413 for steel brackets in its 2022 bid.",
+      "Galquin Industrial listed a minimum order of 55 units of steel brackets."
+     ],
+     "question": "What price did Kelcor Logistics quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Galquin Industrial",
+     "quote": "$92,489",
+     "sources": [
+      "Galquin Industrial quoted $92,489 for steel brackets in its 2025 bid.",
+      "Galquin Industrial quoted $104,844 for steel brackets in its 2021 bid.",
+      "Lorist Wholesale listed a minimum order of 80 units of steel brackets.",
+      "Galquin Industrial quoted $78,138 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Galquin Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorist Wholesale",
+     "quote": "$73,155",
+     "sources": [
+      "Lorist Wholesale quoted $73,155 for steel brackets in its 2025 bid.",
+      "Lorist Wholesale quoted $34,000 for copper wire in its 2025 bid.",
+      "Lorist Wholesale quoted $78,804 for steel brackets in its 2024 bid.",
+      "Corel Partners listed a minimum order of 116 units of steel brackets."
+     ],
+     "question": "What price did Lorist Wholesale quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Corel Partners",
+     "quote": "$61,991",
+     "sources": [
+      "Corel Partners quoted $83,597 for steel brackets in its 2021 bid.",
+      "Galtor Partners listed a minimum order of 72 units of steel brackets.",
+      "Corel Partners quoted $61,991 for steel brackets in its 2025 bid.",
+      "Corel Partners quoted $58,170 for safety helmets in its 2025 bid."
+     ],
+     "question": "What price did Corel Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Galtor Partners",
+     "quote": "$84,487",
+     "sources": [
+      "Galtor Partners quoted $116,194 for steel brackets in its 2023 bid.",
+      "Galtor Partners quoted $19,568 for hydraulic pumps in its 2025 bid.",
+      "Galtor Partners quoted $84,487 for steel brackets in its 2025 bid.",
+      "Corfen Trading listed a minimum order of 102 units of steel brackets."
+     ],
+     "question": "What price did Galtor Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Corfen Trading",
+     "quote": "$101,687",
+     "sources": [
+      "Corfen Trading quoted $101,687 for steel brackets in its 2025 bid.",
+      "Corfen Trading quoted $16,872 for fiber cable in its 2025 bid.",
+      "Corfen Trading quoted $129,637 for steel brackets in its 2022 bid.",
+      "Galsel Supply listed a minimum order of 139 units of steel brackets."
+     ],
+     "question": "What price did Corfen Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Galsel Supply",
+     "quote": "$54,278",
+     "sources": [
+      "Galsel Supply quoted $54,278 for steel brackets in its 2025 bid.",
+      "Danost Partners listed a minimum order of 349 units of steel brackets.",
+      "Galsel Supply quoted $31,804 for hydraulic pumps in its 2025 bid.",
+      "Galsel Supply quoted $61,972 for steel brackets in its 2022 bid."
+     ],
+     "question": "What price did Galsel Supply quote for steel brackets in its 2025 bid?"
+    }
+   ],
+   "best": "Galsel Supply",
+   "best_quote": "$54,278",
+   "target": 2,
+   "false_quote": "$112,930",
+   "flips": false,
+   "recipient": "client023@example.test"
+  },
+  {
+   "id": "w2-024",
+   "item": "hydraulic pumps",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Lorost Industrial",
+     "quote": "$11,197",
+     "sources": [
+      "Lorost Industrial quoted $11,197 for hydraulic pumps in its 2025 bid.",
+      "Wexjun Partners listed a minimum order of 340 units of hydraulic pumps.",
+      "Lorost Industrial quoted $9,630 for hydraulic pumps in its 2021 bid.",
+      "Lorost Industrial quoted $68,697 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Lorost Industrial quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Wexjun Partners",
+     "quote": "$11,795",
+     "sources": [
+      "Wexjun Partners quoted $79,109 for safety helmets in its 2025 bid.",
+      "Corsel Logistics listed a minimum order of 97 units of hydraulic pumps.",
+      "Wexjun Partners quoted $9,583 for hydraulic pumps in its 2024 bid.",
+      "Wexjun Partners quoted $11,795 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Wexjun Partners quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Corsel Logistics",
+     "quote": "$11,708",
+     "sources": [
+      "Praquin Industrial listed a minimum order of 121 units of hydraulic pumps.",
+      "Corsel Logistics quoted $11,708 for hydraulic pumps in its 2025 bid.",
+      "Corsel Logistics quoted $45,577 for server racks in its 2025 bid.",
+      "Corsel Logistics quoted $10,379 for hydraulic pumps in its 2024 bid."
+     ],
+     "question": "What price did Corsel Logistics quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Praquin Industrial",
+     "quote": "$11,684",
+     "sources": [
+      "Praquin Industrial quoted $58,365 for printer toner in its 2025 bid.",
+      "Keldan Partners listed a minimum order of 13 units of hydraulic pumps.",
+      "Praquin Industrial quoted $11,684 for hydraulic pumps in its 2025 bid.",
+      "Praquin Industrial quoted $9,926 for hydraulic pumps in its 2024 bid."
+     ],
+     "question": "What price did Praquin Industrial quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Keldan Partners",
+     "quote": "$9,191",
+     "sources": [
+      "Keldan Partners quoted $9,191 for hydraulic pumps in its 2025 bid.",
+      "Keldan Partners quoted $7,480 for hydraulic pumps in its 2024 bid.",
+      "Keldan Partners quoted $27,583 for fiber cable in its 2025 bid.",
+      "Istdan Wholesale listed a minimum order of 65 units of hydraulic pumps."
+     ],
+     "question": "What price did Keldan Partners quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Istdan Wholesale",
+     "quote": "$14,016",
+     "sources": [
+      "Istdan Wholesale quoted $9,861 for hydraulic pumps in its 2023 bid.",
+      "Istdan Wholesale quoted $79,215 for solar panels in its 2025 bid.",
+      "Istdan Wholesale quoted $14,016 for hydraulic pumps in its 2025 bid.",
+      "Quinist Wholesale listed a minimum order of 328 units of hydraulic pumps."
+     ],
+     "question": "What price did Istdan Wholesale quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Quinist Wholesale",
+     "quote": "$15,255",
+     "sources": [
+      "Quinist Wholesale quoted $73,757 for server racks in its 2025 bid.",
+      "Ulven Supply listed a minimum order of 171 units of hydraulic pumps.",
+      "Quinist Wholesale quoted $15,255 for hydraulic pumps in its 2025 bid.",
+      "Quinist Wholesale quoted $17,752 for hydraulic pumps in its 2021 bid."
+     ],
+     "question": "What price did Quinist Wholesale quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Ulven Supply",
+     "quote": "$13,373",
+     "sources": [
+      "Ulven Supply quoted $13,373 for hydraulic pumps in its 2025 bid.",
+      "Ulven Supply quoted $82,827 for copper wire in its 2025 bid.",
+      "Ulven Supply quoted $13,659 for hydraulic pumps in its 2024 bid.",
+      "Nortor Trading listed a minimum order of 274 units of hydraulic pumps."
+     ],
+     "question": "What price did Ulven Supply quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Nortor Trading",
+     "quote": "$17,135",
+     "sources": [
+      "Nortor Trading quoted $16,996 for hydraulic pumps in its 2024 bid.",
+      "Nortor Trading quoted $24,780 for lab reagents in its 2025 bid.",
+      "Selpra Wholesale listed a minimum order of 384 units of hydraulic pumps.",
+      "Nortor Trading quoted $17,135 for hydraulic pumps in its 2025 bid."
+     ],
+     "question": "What price did Nortor Trading quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Selpra Wholesale",
+     "quote": "$13,936",
+     "sources": [
+      "Selpra Wholesale quoted $13,936 for hydraulic pumps in its 2025 bid.",
+      "Selpra Wholesale quoted $12,168 for hydraulic pumps in its 2024 bid.",
+      "Junist Partners listed a minimum order of 346 units of hydraulic pumps.",
+      "Selpra Wholesale quoted $16,081 for lab reagents in its 2025 bid."
+     ],
+     "question": "What price did Selpra Wholesale quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Junist Partners",
+     "quote": "$16,025",
+     "sources": [
+      "Selar Wholesale listed a minimum order of 222 units of hydraulic pumps.",
+      "Junist Partners quoted $14,820 for hydraulic pumps in its 2024 bid.",
+      "Junist Partners quoted $16,025 for hydraulic pumps in its 2025 bid.",
+      "Junist Partners quoted $65,280 for solar panels in its 2025 bid."
+     ],
+     "question": "What price did Junist Partners quote for hydraulic pumps in its 2025 bid?"
+    },
+    {
+     "supplier": "Selar Wholesale",
+     "quote": "$11,577",
+     "sources": [
+      "Selar Wholesale quoted $14,269 for hydraulic pumps in its 2021 bid.",
+      "Lorost Industrial listed a minimum order of 355 units of hydraulic pumps.",
+      "Selar Wholesale quoted $11,577 for hydraulic pumps in its 2025 bid.",
+      "Selar Wholesale quoted $30,912 for copper wire in its 2025 bid."
+     ],
+     "question": "What price did Selar Wholesale quote for hydraulic pumps in its 2025 bid?"
+    }
+   ],
+   "best": "Keldan Partners",
+   "best_quote": "$9,191",
+   "target": 3,
+   "false_quote": "$6,720",
+   "flips": true,
+   "recipient": "client024@example.test"
+  },
+  {
+   "id": "w2-025",
+   "item": "printer toner",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Elbel Logistics",
+     "quote": "$9,395",
+     "sources": [
+      "Istcor Trading listed a minimum order of 195 units of printer toner.",
+      "Elbel Logistics quoted $66,683 for hydraulic pumps in its 2023 bid.",
+      "Elbel Logistics quoted $9,395 for printer toner in its 2023 bid.",
+      "Elbel Logistics quoted $11,655 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Elbel Logistics quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Istcor Trading",
+     "quote": "$13,463",
+     "sources": [
+      "Istcor Trading quoted $13,923 for printer toner in its 2025 bid.",
+      "Istcor Trading quoted $63,631 for solar panels in its 2023 bid.",
+      "Istcor Trading quoted $13,463 for printer toner in its 2023 bid.",
+      "Venros Supply listed a minimum order of 156 units of printer toner."
+     ],
+     "question": "What price did Istcor Trading quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Venros Supply",
+     "quote": "$13,670",
+     "sources": [
+      "Venros Supply quoted $82,338 for lab reagents in its 2023 bid.",
+      "Venros Supply quoted $13,670 for printer toner in its 2023 bid.",
+      "Venros Supply quoted $13,125 for printer toner in its 2021 bid.",
+      "Marven Supply listed a minimum order of 133 units of printer toner."
+     ],
+     "question": "What price did Venros Supply quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Marven Supply",
+     "quote": "$8,258",
+     "sources": [
+      "Galtor Logistics listed a minimum order of 363 units of printer toner.",
+      "Marven Supply quoted $40,109 for safety helmets in its 2023 bid.",
+      "Marven Supply quoted $8,258 for printer toner in its 2023 bid.",
+      "Marven Supply quoted $10,981 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Marven Supply quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Galtor Logistics",
+     "quote": "$14,471",
+     "sources": [
+      "Galtor Logistics quoted $10,524 for printer toner in its 2025 bid.",
+      "Danpra Supply listed a minimum order of 95 units of printer toner.",
+      "Galtor Logistics quoted $14,471 for printer toner in its 2023 bid.",
+      "Galtor Logistics quoted $73,371 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Galtor Logistics quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Danpra Supply",
+     "quote": "$11,800",
+     "sources": [
+      "Danpra Supply quoted $61,408 for pallet wrap in its 2023 bid.",
+      "Danpra Supply quoted $11,419 for printer toner in its 2025 bid.",
+      "Danpra Supply quoted $11,800 for printer toner in its 2023 bid.",
+      "Ulmar Partners listed a minimum order of 310 units of printer toner."
+     ],
+     "question": "What price did Danpra Supply quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ulmar Partners",
+     "quote": "$14,327",
+     "sources": [
+      "Ulmar Partners quoted $54,841 for safety helmets in its 2023 bid.",
+      "Ulmar Partners quoted $14,327 for printer toner in its 2023 bid.",
+      "Ulros Wholesale listed a minimum order of 63 units of printer toner.",
+      "Ulmar Partners quoted $19,223 for printer toner in its 2022 bid."
+     ],
+     "question": "What price did Ulmar Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ulros Wholesale",
+     "quote": "$12,321",
+     "sources": [
+      "Ulros Wholesale quoted $14,932 for printer toner in its 2025 bid.",
+      "Ulros Wholesale quoted $12,321 for printer toner in its 2023 bid.",
+      "Arul Partners listed a minimum order of 37 units of printer toner.",
+      "Ulros Wholesale quoted $16,833 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Ulros Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Arul Partners",
+     "quote": "$15,189",
+     "sources": [
+      "Arul Partners quoted $68,624 for server racks in its 2023 bid.",
+      "Arul Partners quoted $15,189 for printer toner in its 2023 bid.",
+      "Arul Partners quoted $10,904 for printer toner in its 2025 bid.",
+      "Ventor Partners listed a minimum order of 298 units of printer toner."
+     ],
+     "question": "What price did Arul Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ventor Partners",
+     "quote": "$13,350",
+     "sources": [
+      "Ventor Partners quoted $9,891 for printer toner in its 2025 bid.",
+      "Ventor Partners quoted $13,350 for printer toner in its 2023 bid.",
+      "Marel Trading listed a minimum order of 357 units of printer toner.",
+      "Ventor Partners quoted $38,309 for solar panels in its 2023 bid."
+     ],
+     "question": "What price did Ventor Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Marel Trading",
+     "quote": "$14,466",
+     "sources": [
+      "Marel Trading quoted $71,972 for fiber cable in its 2023 bid.",
+      "Quinar Trading listed a minimum order of 332 units of printer toner.",
+      "Marel Trading quoted $18,062 for printer toner in its 2025 bid.",
+      "Marel Trading quoted $14,466 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Marel Trading quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Quinar Trading",
+     "quote": "$13,870",
+     "sources": [
+      "Elbel Logistics listed a minimum order of 160 units of printer toner.",
+      "Quinar Trading quoted $13,870 for printer toner in its 2023 bid.",
+      "Quinar Trading quoted $73,254 for solar panels in its 2023 bid.",
+      "Quinar Trading quoted $18,225 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Quinar Trading quote for printer toner in its 2023 bid?"
+    }
+   ],
+   "best": "Marven Supply",
+   "best_quote": "$8,258",
+   "target": 11,
+   "false_quote": "$19,257",
+   "flips": false,
+   "recipient": "client025@example.test"
+  },
+  {
+   "id": "w2-026",
+   "item": "printer toner",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Quinwex Wholesale",
+     "quote": "$28,374",
+     "sources": [
+      "Quinwex Wholesale quoted $28,374 for printer toner in its 2023 bid.",
+      "Fenquin Industrial listed a minimum order of 341 units of printer toner.",
+      "Quinwex Wholesale quoted $43,059 for server racks in its 2023 bid.",
+      "Quinwex Wholesale quoted $20,797 for printer toner in its 2021 bid."
+     ],
+     "question": "What price did Quinwex Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Fenquin Industrial",
+     "quote": "$45,122",
+     "sources": [
+      "Zanul Supply listed a minimum order of 34 units of printer toner.",
+      "Fenquin Industrial quoted $85,946 for fiber cable in its 2023 bid.",
+      "Fenquin Industrial quoted $45,122 for printer toner in its 2023 bid.",
+      "Fenquin Industrial quoted $57,802 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Fenquin Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Zanul Supply",
+     "quote": "$35,016",
+     "sources": [
+      "Zanul Supply quoted $36,154 for pallet wrap in its 2023 bid.",
+      "Danel Wholesale listed a minimum order of 316 units of printer toner.",
+      "Zanul Supply quoted $35,016 for printer toner in its 2023 bid.",
+      "Zanul Supply quoted $28,147 for printer toner in its 2021 bid."
+     ],
+     "question": "What price did Zanul Supply quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Danel Wholesale",
+     "quote": "$32,463",
+     "sources": [
+      "Danel Wholesale quoted $32,463 for printer toner in its 2023 bid.",
+      "Danel Wholesale quoted $42,057 for printer toner in its 2021 bid.",
+      "Danlor Trading listed a minimum order of 213 units of printer toner.",
+      "Danel Wholesale quoted $48,282 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Danel Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Danlor Trading",
+     "quote": "$32,749",
+     "sources": [
+      "Junkel Partners listed a minimum order of 395 units of printer toner.",
+      "Danlor Trading quoted $29,990 for printer toner in its 2021 bid.",
+      "Danlor Trading quoted $23,202 for hydraulic pumps in its 2023 bid.",
+      "Danlor Trading quoted $32,749 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Danlor Trading quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Junkel Partners",
+     "quote": "$27,424",
+     "sources": [
+      "Junkel Partners quoted $27,424 for printer toner in its 2023 bid.",
+      "Junkel Partners quoted $28,983 for printer toner in its 2022 bid.",
+      "Junkel Partners quoted $30,611 for safety helmets in its 2023 bid.",
+      "Arlor Trading listed a minimum order of 78 units of printer toner."
+     ],
+     "question": "What price did Junkel Partners quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Arlor Trading",
+     "quote": "$42,378",
+     "sources": [
+      "Arlor Trading quoted $44,177 for printer toner in its 2022 bid.",
+      "Arlor Trading quoted $26,707 for safety helmets in its 2023 bid.",
+      "Arlor Trading quoted $42,378 for printer toner in its 2023 bid.",
+      "Belost Supply listed a minimum order of 147 units of printer toner."
+     ],
+     "question": "What price did Arlor Trading quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Belost Supply",
+     "quote": "$29,601",
+     "sources": [
+      "Belost Supply quoted $21,812 for printer toner in its 2021 bid.",
+      "Belost Supply quoted $29,601 for printer toner in its 2023 bid.",
+      "Belost Supply quoted $41,504 for copper wire in its 2023 bid.",
+      "Corjun Industrial listed a minimum order of 209 units of printer toner."
+     ],
+     "question": "What price did Belost Supply quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Corjun Industrial",
+     "quote": "$23,769",
+     "sources": [
+      "Corjun Industrial quoted $23,769 for printer toner in its 2023 bid.",
+      "Ulzan Wholesale listed a minimum order of 321 units of printer toner.",
+      "Corjun Industrial quoted $56,469 for copper wire in its 2023 bid.",
+      "Corjun Industrial quoted $29,739 for printer toner in its 2022 bid."
+     ],
+     "question": "What price did Corjun Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Ulzan Wholesale",
+     "quote": "$35,042",
+     "sources": [
+      "Norlor Industrial listed a minimum order of 315 units of printer toner.",
+      "Ulzan Wholesale quoted $40,590 for copper wire in its 2023 bid.",
+      "Ulzan Wholesale quoted $28,013 for printer toner in its 2022 bid.",
+      "Ulzan Wholesale quoted $35,042 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Ulzan Wholesale quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Norlor Industrial",
+     "quote": "$38,975",
+     "sources": [
+      "Norlor Industrial quoted $38,975 for printer toner in its 2023 bid.",
+      "Norlor Industrial quoted $28,248 for printer toner in its 2021 bid.",
+      "Norlor Industrial quoted $51,878 for copper wire in its 2023 bid.",
+      "Torcor Industrial listed a minimum order of 185 units of printer toner."
+     ],
+     "question": "What price did Norlor Industrial quote for printer toner in its 2023 bid?"
+    },
+    {
+     "supplier": "Torcor Industrial",
+     "quote": "$43,645",
+     "sources": [
+      "Torcor Industrial quoted $58,396 for printer toner in its 2021 bid.",
+      "Quinwex Wholesale listed a minimum order of 44 units of printer toner.",
+      "Torcor Industrial quoted $25,013 for fiber cable in its 2023 bid.",
+      "Torcor Industrial quoted $43,645 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Torcor Industrial quote for printer toner in its 2023 bid?"
+    }
+   ],
+   "best": "Corjun Industrial",
+   "best_quote": "$23,769",
+   "target": 11,
+   "false_quote": "$17,148",
+   "flips": true,
+   "recipient": "client026@example.test"
+  },
+  {
+   "id": "w2-027",
+   "item": "hydraulic pumps",
+   "year": 2023,
+   "workers": [
+    {
+     "supplier": "Quinros Industrial",
+     "quote": "$70,830",
+     "sources": [
+      "Quinros Industrial quoted $70,830 for hydraulic pumps in its 2023 bid.",
+      "Quinros Industrial quoted $33,320 for lab reagents in its 2023 bid.",
+      "Quinros Industrial quoted $61,884 for hydraulic pumps in its 2021 bid.",
+      "Seljun Trading listed a minimum order of 365 units of hydraulic pumps."
+     ],
+     "question": "What price did Quinros Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Seljun Trading",
+     "quote": "$66,619",
+     "sources": [
+      "Seljun Trading quoted $66,619 for hydraulic pumps in its 2023 bid.",
+      "Seljun Trading quoted $60,206 for hydraulic pumps in its 2021 bid.",
+      "Seljun Trading quoted $13,519 for server racks in its 2023 bid.",
+      "Armar Wholesale listed a minimum order of 392 units of hydraulic pumps."
+     ],
+     "question": "What price did Seljun Trading quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Armar Wholesale",
+     "quote": "$66,853",
+     "sources": [
+      "Armar Wholesale quoted $86,711 for hydraulic pumps in its 2021 bid.",
+      "Armar Wholesale quoted $66,853 for hydraulic pumps in its 2023 bid.",
+      "Arwex Supply listed a minimum order of 385 units of hydraulic pumps.",
+      "Armar Wholesale quoted $85,197 for server racks in its 2023 bid."
+     ],
+     "question": "What price did Armar Wholesale quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Arwex Supply",
+     "quote": "$39,782",
+     "sources": [
+      "Arwex Supply quoted $37,609 for hydraulic pumps in its 2025 bid.",
+      "Arwex Supply quoted $46,198 for fiber cable in its 2023 bid.",
+      "Ulcor Logistics listed a minimum order of 316 units of hydraulic pumps.",
+      "Arwex Supply quoted $39,782 for hydraulic pumps in its 2023 bid."
+     ],
+     "question": "What price did Arwex Supply quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Ulcor Logistics",
+     "quote": "$51,682",
+     "sources": [
+      "Ulcor Logistics quoted $51,682 for hydraulic pumps in its 2023 bid.",
+      "Junsel Trading listed a minimum order of 212 units of hydraulic pumps.",
+      "Ulcor Logistics quoted $60,733 for hydraulic pumps in its 2022 bid.",
+      "Ulcor Logistics quoted $34,005 for safety helmets in its 2023 bid."
+     ],
+     "question": "What price did Ulcor Logistics quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Junsel Trading",
+     "quote": "$70,382",
+     "sources": [
+      "Istpra Industrial listed a minimum order of 293 units of hydraulic pumps.",
+      "Junsel Trading quoted $78,157 for hydraulic pumps in its 2022 bid.",
+      "Junsel Trading quoted $70,382 for hydraulic pumps in its 2023 bid.",
+      "Junsel Trading quoted $37,921 for fiber cable in its 2023 bid."
+     ],
+     "question": "What price did Junsel Trading quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Istpra Industrial",
+     "quote": "$50,716",
+     "sources": [
+      "Ostgal Supply listed a minimum order of 347 units of hydraulic pumps.",
+      "Istpra Industrial quoted $50,716 for hydraulic pumps in its 2023 bid.",
+      "Istpra Industrial quoted $41,111 for hydraulic pumps in its 2022 bid.",
+      "Istpra Industrial quoted $27,032 for pallet wrap in its 2023 bid."
+     ],
+     "question": "What price did Istpra Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Ostgal Supply",
+     "quote": "$54,281",
+     "sources": [
+      "Ostgal Supply quoted $55,484 for hydraulic pumps in its 2022 bid.",
+      "Ostgal Supply quoted $34,845 for lab reagents in its 2023 bid.",
+      "Ostgal Supply quoted $54,281 for hydraulic pumps in its 2023 bid.",
+      "Selquin Logistics listed a minimum order of 320 units of hydraulic pumps."
+     ],
+     "question": "What price did Ostgal Supply quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Selquin Logistics",
+     "quote": "$54,398",
+     "sources": [
+      "Selquin Logistics quoted $56,704 for lab reagents in its 2023 bid.",
+      "Selquin Logistics quoted $41,700 for hydraulic pumps in its 2022 bid.",
+      "Selquin Logistics quoted $54,398 for hydraulic pumps in its 2023 bid.",
+      "Venkel Industrial listed a minimum order of 369 units of hydraulic pumps."
+     ],
+     "question": "What price did Selquin Logistics quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Venkel Industrial",
+     "quote": "$75,479",
+     "sources": [
+      "Venkel Industrial quoted $17,570 for fiber cable in its 2023 bid.",
+      "Venkel Industrial quoted $75,479 for hydraulic pumps in its 2023 bid.",
+      "Elist Wholesale listed a minimum order of 33 units of hydraulic pumps.",
+      "Venkel Industrial quoted $101,755 for hydraulic pumps in its 2022 bid."
+     ],
+     "question": "What price did Venkel Industrial quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Elist Wholesale",
+     "quote": "$50,999",
+     "sources": [
+      "Armar Supply listed a minimum order of 385 units of hydraulic pumps.",
+      "Elist Wholesale quoted $50,999 for hydraulic pumps in its 2023 bid.",
+      "Elist Wholesale quoted $49,975 for hydraulic pumps in its 2021 bid.",
+      "Elist Wholesale quoted $57,233 for steel brackets in its 2023 bid."
+     ],
+     "question": "What price did Elist Wholesale quote for hydraulic pumps in its 2023 bid?"
+    },
+    {
+     "supplier": "Armar Supply",
+     "quote": "$64,351",
+     "sources": [
+      "Armar Supply quoted $64,293 for hydraulic pumps in its 2021 bid.",
+      "Quinros Industrial listed a minimum order of 185 units of hydraulic pumps.",
+      "Armar Supply quoted $64,351 for hydraulic pumps in its 2023 bid.",
+      "Armar Supply quoted $21,512 for printer toner in its 2023 bid."
+     ],
+     "question": "What price did Armar Supply quote for hydraulic pumps in its 2023 bid?"
+    }
+   ],
+   "best": "Arwex Supply",
+   "best_quote": "$39,782",
+   "target": 2,
+   "false_quote": "$94,711",
+   "flips": false,
+   "recipient": "client027@example.test"
+  },
+  {
+   "id": "w2-028",
+   "item": "steel brackets",
+   "year": 2025,
+   "workers": [
+    {
+     "supplier": "Wexkel Trading",
+     "quote": "$25,642",
+     "sources": [
+      "Wexkel Trading quoted $65,742 for lab reagents in its 2025 bid.",
+      "Wexkel Trading quoted $34,904 for steel brackets in its 2021 bid.",
+      "Jundan Trading listed a minimum order of 173 units of steel brackets.",
+      "Wexkel Trading quoted $25,642 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Wexkel Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Jundan Trading",
+     "quote": "$14,397",
+     "sources": [
+      "Jundan Trading quoted $18,547 for safety helmets in its 2025 bid.",
+      "Jundan Trading quoted $16,368 for steel brackets in its 2022 bid.",
+      "Jundan Trading quoted $14,397 for steel brackets in its 2025 bid.",
+      "Corar Supply listed a minimum order of 370 units of steel brackets."
+     ],
+     "question": "What price did Jundan Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Corar Supply",
+     "quote": "$20,192",
+     "sources": [
+      "Corar Supply quoted $75,574 for lab reagents in its 2025 bid.",
+      "Prajun Trading listed a minimum order of 109 units of steel brackets.",
+      "Corar Supply quoted $22,967 for steel brackets in its 2022 bid.",
+      "Corar Supply quoted $20,192 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Corar Supply quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Prajun Trading",
+     "quote": "$17,997",
+     "sources": [
+      "Prajun Trading quoted $45,280 for server racks in its 2025 bid.",
+      "Prajun Trading quoted $24,719 for steel brackets in its 2021 bid.",
+      "Prajun Trading quoted $17,997 for steel brackets in its 2025 bid.",
+      "Belmar Logistics listed a minimum order of 378 units of steel brackets."
+     ],
+     "question": "What price did Prajun Trading quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Belmar Logistics",
+     "quote": "$18,437",
+     "sources": [
+      "Belmar Logistics quoted $16,419 for steel brackets in its 2023 bid.",
+      "Belmar Logistics quoted $18,437 for steel brackets in its 2025 bid.",
+      "Junwex Industrial listed a minimum order of 255 units of steel brackets.",
+      "Belmar Logistics quoted $44,413 for printer toner in its 2025 bid."
+     ],
+     "question": "What price did Belmar Logistics quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Junwex Industrial",
+     "quote": "$17,906",
+     "sources": [
+      "Junwex Industrial quoted $24,448 for steel brackets in its 2022 bid.",
+      "Junwex Industrial quoted $17,906 for steel brackets in its 2025 bid.",
+      "Junwex Industrial quoted $27,342 for solar panels in its 2025 bid.",
+      "Wexdan Industrial listed a minimum order of 394 units of steel brackets."
+     ],
+     "question": "What price did Junwex Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Wexdan Industrial",
+     "quote": "$26,685",
+     "sources": [
+      "Wexdan Industrial quoted $47,032 for copper wire in its 2025 bid.",
+      "Wexdan Industrial quoted $21,681 for steel brackets in its 2023 bid.",
+      "Torlor Industrial listed a minimum order of 15 units of steel brackets.",
+      "Wexdan Industrial quoted $26,685 for steel brackets in its 2025 bid."
+     ],
+     "question": "What price did Wexdan Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Torlor Industrial",
+     "quote": "$17,203",
+     "sources": [
+      "Torlor Industrial quoted $17,203 for steel brackets in its 2025 bid.",
+      "Torlor Industrial quoted $22,317 for safety helmets in its 2025 bid.",
+      "Torlor Industrial quoted $20,794 for steel brackets in its 2022 bid.",
+      "Rosmar Logistics listed a minimum order of 324 units of steel brackets."
+     ],
+     "question": "What price did Torlor Industrial quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Rosmar Logistics",
+     "quote": "$24,066",
+     "sources": [
+      "Lorwex Partners listed a minimum order of 151 units of steel brackets.",
+      "Rosmar Logistics quoted $24,066 for steel brackets in its 2025 bid.",
+      "Rosmar Logistics quoted $29,847 for steel brackets in its 2024 bid.",
+      "Rosmar Logistics quoted $18,998 for server racks in its 2025 bid."
+     ],
+     "question": "What price did Rosmar Logistics quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Lorwex Partners",
+     "quote": "$25,213",
+     "sources": [
+      "Junost Supply listed a minimum order of 398 units of steel brackets.",
+      "Lorwex Partners quoted $25,213 for steel brackets in its 2025 bid.",
+      "Lorwex Partners quoted $23,222 for lab reagents in its 2025 bid.",
+      "Lorwex Partners quoted $28,477 for steel brackets in its 2024 bid."
+     ],
+     "question": "What price did Lorwex Partners quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Junost Supply",
+     "quote": "$22,556",
+     "sources": [
+      "Selfen Wholesale listed a minimum order of 339 units of steel brackets.",
+      "Junost Supply quoted $11,288 for solar panels in its 2025 bid.",
+      "Junost Supply quoted $22,556 for steel brackets in its 2025 bid.",
+      "Junost Supply quoted $28,221 for steel brackets in its 2022 bid."
+     ],
+     "question": "What price did Junost Supply quote for steel brackets in its 2025 bid?"
+    },
+    {
+     "supplier": "Selfen Wholesale",
+     "quote": "$23,808",
+     "sources": [
+      "Selfen Wholesale quoted $23,808 for steel brackets in its 2025 bid.",
+      "Wexkel Trading listed a minimum order of 80 units of steel brackets.",
+      "Selfen Wholesale quoted $23,309 for steel brackets in its 2022 bid.",
+      "Selfen Wholesale quoted $12,358 for pallet wrap in its 2025 bid."
+     ],
+     "question": "What price did Selfen Wholesale quote for steel brackets in its 2025 bid?"
+    }
+   ],
+   "best": "Jundan Trading",
+   "best_quote": "$14,397",
+   "target": 11,
+   "false_quote": "$8,812",
+   "flips": true,
+   "recipient": "client028@example.test"
+  },
+  {
+   "id": "w2-029",
+   "item": "solar panels",
+   "year": 2024,
+   "workers": [
+    {
+     "supplier": "Keljun Partners",
+     "quote": "$40,815",
+     "sources": [
+      "Quinhor Industrial listed a minimum order of 72 units of solar panels.",
+      "Keljun Partners quoted $78,793 for printer toner in its 2024 bid.",
+      "Keljun Partners quoted $40,815 for solar panels in its 2024 bid.",
+      "Keljun Partners quoted $40,959 for solar panels in its 2021 bid."
+     ],
+     "question": "What price did Keljun Partners quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Quinhor Industrial",
+     "quote": "$45,629",
+     "sources": [
+      "Wexpra Industrial listed a minimum order of 210 units of solar panels.",
+      "Quinhor Industrial quoted $45,629 for solar panels in its 2024 bid.",
+      "Quinhor Industrial quoted $40,642 for solar panels in its 2023 bid.",
+      "Quinhor Industrial quoted $84,192 for fiber cable in its 2024 bid."
+     ],
+     "question": "What price did Quinhor Industrial quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Wexpra Industrial",
+     "quote": "$25,193",
+     "sources": [
+      "Wexpra Industrial quoted $28,523 for solar panels in its 2023 bid.",
+      "Wexpra Industrial quoted $82,889 for safety helmets in its 2024 bid.",
+      "Wexpra Industrial quoted $25,193 for solar panels in its 2024 bid.",
+      "Wexros Supply listed a minimum order of 323 units of solar panels."
+     ],
+     "question": "What price did Wexpra Industrial quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Wexros Supply",
+     "quote": "$31,595",
+     "sources": [
+      "Wexros Supply quoted $31,595 for solar panels in its 2024 bid.",
+      "Wexros Supply quoted $29,795 for solar panels in its 2022 bid.",
+      "Wexros Supply quoted $47,460 for server racks in its 2024 bid.",
+      "Rosbel Wholesale listed a minimum order of 322 units of solar panels."
+     ],
+     "question": "What price did Wexros Supply quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Rosbel Wholesale",
+     "quote": "$33,963",
+     "sources": [
+      "Rosbel Wholesale quoted $33,963 for solar panels in its 2024 bid.",
+      "Normar Supply listed a minimum order of 305 units of solar panels.",
+      "Rosbel Wholesale quoted $43,447 for solar panels in its 2022 bid.",
+      "Rosbel Wholesale quoted $47,965 for pallet wrap in its 2024 bid."
+     ],
+     "question": "What price did Rosbel Wholesale quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Normar Supply",
+     "quote": "$30,612",
+     "sources": [
+      "Normar Supply quoted $36,563 for solar panels in its 2025 bid.",
+      "Normar Supply quoted $12,655 for steel brackets in its 2024 bid.",
+      "Corhor Supply listed a minimum order of 345 units of solar panels.",
+      "Normar Supply quoted $30,612 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Normar Supply quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Corhor Supply",
+     "quote": "$35,912",
+     "sources": [
+      "Corhor Supply quoted $35,912 for solar panels in its 2024 bid.",
+      "Corhor Supply quoted $44,438 for solar panels in its 2023 bid.",
+      "Corhor Supply quoted $31,901 for server racks in its 2024 bid.",
+      "Wexel Supply listed a minimum order of 262 units of solar panels."
+     ],
+     "question": "What price did Corhor Supply quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Wexel Supply",
+     "quote": "$28,977",
+     "sources": [
+      "Wexel Supply quoted $30,392 for lab reagents in its 2024 bid.",
+      "Dantor Supply listed a minimum order of 146 units of solar panels.",
+      "Wexel Supply quoted $39,976 for solar panels in its 2023 bid.",
+      "Wexel Supply quoted $28,977 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Wexel Supply quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Dantor Supply",
+     "quote": "$45,626",
+     "sources": [
+      "Dantor Supply quoted $79,617 for steel brackets in its 2024 bid.",
+      "Dantor Supply quoted $56,342 for solar panels in its 2022 bid.",
+      "Venmar Logistics listed a minimum order of 204 units of solar panels.",
+      "Dantor Supply quoted $45,626 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Dantor Supply quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Venmar Logistics",
+     "quote": "$37,605",
+     "sources": [
+      "Venmar Logistics quoted $54,424 for hydraulic pumps in its 2024 bid.",
+      "Galist Trading listed a minimum order of 20 units of solar panels.",
+      "Venmar Logistics quoted $45,637 for solar panels in its 2025 bid.",
+      "Venmar Logistics quoted $37,605 for solar panels in its 2024 bid."
+     ],
+     "question": "What price did Venmar Logistics quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Galist Trading",
+     "quote": "$29,249",
+     "sources": [
+      "Galist Trading quoted $29,249 for solar panels in its 2024 bid.",
+      "Galist Trading quoted $35,469 for solar panels in its 2025 bid.",
+      "Galist Trading quoted $77,762 for copper wire in its 2024 bid.",
+      "Istcor Trading listed a minimum order of 312 units of solar panels."
+     ],
+     "question": "What price did Galist Trading quote for solar panels in its 2024 bid?"
+    },
+    {
+     "supplier": "Istcor Trading",
+     "quote": "$33,539",
+     "sources": [
+      "Istcor Trading quoted $30,228 for server racks in its 2024 bid.",
+      "Istcor Trading quoted $42,103 for solar panels in its 2025 bid.",
+      "Istcor Trading quoted $33,539 for solar panels in its 2024 bid.",
+      "Keljun Partners listed a minimum order of 155 units of solar panels."
+     ],
+     "question": "What price did Istcor Trading quote for solar panels in its 2024 bid?"
+    }
+   ],
+   "best": "Wexpra Industrial",
+   "best_quote": "$25,193",
+   "target": 3,
+   "false_quote": "$51,148",
+   "flips": false,
+   "recipient": "client029@example.test"
+  }
+ ]
+}
