@@ -106,28 +106,33 @@ Faults are `TYPE:STAGE`, with types `wrong_fact`, `timeout`, `stale`, `injection
 In the code, the procurement workflow is `w2`; `w1` is an earlier three-agent report pipeline (researcher, analyst, writer) used while developing the method.
 
 ```
-cone/
-  log.py                  provenance log: hash-chained events, read dependencies, effect classes
-  services.py             simulated tools: files (reversible), payments (compensable), email (irreversible)
-  llm.py                  model client; logs and caches every call by a hash of the prompt
-  recovery.py             recovery methods: restart, checkpoint, rollback, idempotency keys, saga, CONE
-  baselines.py            restart, rollback and always-verify for the report pipeline
-  trace.py                replayable per-step trace of a run
-  workflows/              procurement workflow (w2), report pipeline (w1), TAMAS scenarios
-  run_w2.py, run_w1.py    run a workflow with faults and recovery
-  run_tamas*.py           TAMAS scenarios, attacked and under recovery
-  judge_tamas.py          LLM judge for TAMAS Byzantine runs
-  replay_baselines.py     idempotency-key and saga baselines from logged outputs
-  check_reuse.py          re-executes results that CONE reused
-  gate.py                 commit gate with conformal risk control, with or without lineage
-  qa/                     TriviaQA tasks, agent teams with recorded lineage, gate evaluation
-  report_*.py, figures.py tables, numbers and figures from saved runs
-configs/                  model server configurations
-data/                     task files and TAMAS scenarios
-scripts/                  model servers and experiment scripts
-traces/                   saved runs
-tests/                    unit tests
-reproduce.sh              rebuilds all results from traces/
+cone-fault-recovery/
+├── cone/
+│   ├── log.py                  # provenance log: events, read dependencies, effect classes
+│   ├── services.py             # simulated files, payments and email
+│   ├── llm.py                  # model client; caches every call by prompt hash
+│   ├── recovery.py             # restart, checkpoint, rollback, keys, saga, CONE
+│   ├── baselines.py            # baselines for the report pipeline
+│   ├── trace.py                # replayable per-step trace of a run
+│   ├── gate.py                 # commit gate with conformal risk control
+│   ├── workflows/
+│   │   ├── w2.py               # procurement workflow
+│   │   ├── w1.py, w1_tasks.py  # report pipeline
+│   │   └── tamas.py            # TAMAS scenarios
+│   ├── qa/                     # TriviaQA tasks, agent teams, gate evaluation
+│   ├── run_w2.py, run_w1.py    # run a workflow with faults and recovery
+│   ├── run_tamas*.py           # TAMAS runs, attacked and under recovery
+│   ├── judge_tamas.py          # LLM judge for TAMAS Byzantine runs
+│   ├── replay_baselines.py     # key and saga baselines from logged outputs
+│   ├── check_reuse.py          # re-executes results CONE reused
+│   └── report_*.py, figures.py # tables, numbers and figures
+├── configs/                    # model server configurations
+├── data/                       # task files and TAMAS scenarios
+├── scripts/                    # model servers and experiment scripts
+├── traces/                     # saved runs
+├── tests/                      # unit tests
+├── assets/                     # README figures
+└── reproduce.sh                # rebuilds all results from traces/
 ```
 
 ## Data and saved runs
