@@ -1,4 +1,4 @@
-"""Run W1 over a task split, clean or with faults, and save every run.
+"""Run the report pipeline (W1) over a task split, clean or with faults, and save every run.
 
     python -m cone.run_w1 --config CONFIG --tasks data/w1_tasks.json \
         --split dev --seeds 0 1 2 --faults none wrong_fact:researcher --out runs/pilot \

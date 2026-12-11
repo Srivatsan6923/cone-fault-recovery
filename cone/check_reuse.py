@@ -1,6 +1,6 @@
 """Check that results CONE reused remain valid, by re-executing them with the model.
 
-Two kinds of reuse in a CONE recovery of W2:
+Two kinds of reuse in a CONE recovery of the procurement workflow:
   cutoff     the dependence test found the corrected buyer equivalent to the original,
              so the original executor output was reused. Re-run the executor on the
              *corrected* buyer decision and ask whether it takes the same action.

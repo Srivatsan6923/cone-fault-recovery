@@ -1,4 +1,5 @@
-"""Run rollback-idem and checkpoint-saga on finished W2 runs without a model server.
+"""Run rollback-idem and checkpoint-saga on finished procurement-workflow runs,
+without a model server.
 
     python -m cone.replay_baselines --tasks data/w2_tasks.json --split eval \
         --seeds 0 1 2 --out runs/w2-eval

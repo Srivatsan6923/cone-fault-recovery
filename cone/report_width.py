@@ -1,4 +1,4 @@
-"""Recovery cost against workflow width, from the remote_width.sh runs.
+"""Recovery cost against workflow width, from the scripts/run_width.sh runs.
 
     python -m cone.report_width --runs runs --gen results/generated \
         --results results --fig results/figures

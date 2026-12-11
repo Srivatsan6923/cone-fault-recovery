@@ -1,4 +1,5 @@
-"""W2 and W1 recovery tables and numbers from the saved runs.
+"""Recovery tables and numbers for the procurement workflow (W2) and the report
+pipeline (W1), from the saved runs.
 
     python -m cone.report_phase2 [--w2 runs/w2-eval] [--w1 runs/w1-cone] \
         [--w2-verify runs/w2-verify] --out results/generated

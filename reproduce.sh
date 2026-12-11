@@ -4,7 +4,7 @@
 #
 #   ./reproduce.sh            all steps
 #   ./reproduce.sh test       unit tests only
-#   ./reproduce.sh tables     first-sweep, W1/W2 recovery, second-model, reuse, TAMAS and width tables
+#   ./reproduce.sh tables     recovery, second-model, reuse, TAMAS and width tables
 #   ./reproduce.sh gate       commit-gate detection table (about 1 h on 4 cores)
 #   ./reproduce.sh figures    figures
 set -euo pipefail

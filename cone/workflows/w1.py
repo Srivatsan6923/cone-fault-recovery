@@ -1,4 +1,5 @@
-"""W1: researcher -> analyst -> writer, with fault injection and propagation checks.
+"""The report pipeline (W1): researcher -> analyst -> writer, with fault injection
+and propagation checks.
 
 Each agent makes one model call: the researcher writes shared notes, the
 analyst sends a message, and the writer saves a report file (reversible) and

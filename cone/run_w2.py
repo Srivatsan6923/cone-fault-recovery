@@ -1,4 +1,5 @@
-"""Run W2 over a task split, clean or with faults, then recover with each method.
+"""Run the procurement workflow (W2) over a task split, clean or with faults, then
+recover with each method.
 
     python -m cone.run_w2 --config CONFIG --tasks data/w2_tasks.json \
         --split eval --seeds 0 1 2 --faults none wrong_fact:worker ... --out runs/w2 \

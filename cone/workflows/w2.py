@@ -1,4 +1,5 @@
-"""W2: workers fan out, a buyer decides, an executor pays and emails.
+"""The procurement workflow (W2): workers extract quotes, a buyer decides, and an
+executor pays and emails.
 
 Each worker extracts one supplier's quote from its own sources and writes it to
 shared state. There are three workers unless the tasks are made with --width.
